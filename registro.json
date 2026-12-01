@@ -19,6 +19,11 @@
     "nivel": "🟢",
     "titulo": "Seminario Pago: Dictamen del Revisor Fiscal 2026: De la Auditoría Tradicional a la Era de la IA"
   },
+  "accounter.co::https://accounter.co/boletines/seminario-pago-reforma-bogota-y-novedades-tributarias": {
+    "fecha_detectado": "2026-12-01T00:32:21.834974+00:00",
+    "nivel": "🟢",
+    "titulo": "Seminario pago: Reforma Bogotá y Novedades Tributarias"
+  },
   "accounter.co::https://accounter.co/exclusivo-afiliados/accounterteresponde/accounterteresponde-niif-pymes-martes-27-de-octubre-245": {
     "fecha_detectado": "2026-10-30T02:11:50.810724+00:00",
     "nivel": "🟢",
@@ -299,6 +304,11 @@
     "nivel": "🟠",
     "titulo": "El cambio de administrador no elimina la obligación de certificar los estados financieros en propiedad horizontal – Concepto CTCP 2026-214"
   },
+  "accounter.co::https://accounter.co/normatividad/el-contador-que-fue-revisor-fiscal-no-puede-asesorar-a-esa-entidad-durante-el-ano-siguiente-a-su-retiro-aunque-actue-por-medio-de-una-persona-juridica-concepto-ctcp-2026-238": {
+    "fecha_detectado": "2026-12-01T00:32:21.835059+00:00",
+    "nivel": "🟠",
+    "titulo": "El contador que fue Revisor Fiscal no puede asesorar a esa entidad durante el año siguiente a su retiro, aunque actúe por medio de una persona jurídica — Concepto CTCP 2026-238"
+  },
   "accounter.co::https://accounter.co/normatividad/el-costo-del-inventario-puede-diferir-del-valor-registrado-en-la-escritura-concepto-ctcp-2026-0176": {
     "fecha_detectado": "2026-10-05T19:51:31.547325+00:00",
     "nivel": "🟠",
@@ -338,6 +348,11 @@
     "fecha_detectado": "2026-10-26T17:47:02.207178+00:00",
     "nivel": "🟠",
     "titulo": "En la renta por comparación patrimonial se resta el impuesto de renta efectivamente pagado en el año, no el solo causado — Concepto DIAN 16547 de 2026"
+  },
+  "accounter.co::https://accounter.co/normatividad/en-propiedad-horizontal-el-revisor-fiscal-no-puede-imponer-que-los-soportes-contables-se-consulten-solo-de-forma-presencial-concepto-ctcp-2026-257": {
+    "fecha_detectado": "2026-12-01T00:32:21.835081+00:00",
+    "nivel": "🟠",
+    "titulo": "En propiedad horizontal, el Revisor Fiscal no puede imponer que los soportes contables se consulten solo de forma presencial — Concepto CTCP 2026-257"
   },
   "accounter.co::https://accounter.co/normatividad/estados-financieros-base-para-la-transformacion-de-una-s-a-en-s-a-s-oficio-supersociedades-115-323554-de-2026": {
     "fecha_detectado": "2026-09-25T16:02:59.444208+00:00",
@@ -488,6 +503,11 @@
     "fecha_detectado": "2026-10-22T16:11:45.533477+00:00",
     "nivel": "🟠",
     "titulo": "Límites de las funciones del Revisor Fiscal en una copropiedad frente a la gestión administrativa — Concepto CTCP 2026-172"
+  },
+  "accounter.co::https://accounter.co/normatividad/llevar-reservas-ocasionales-a-ganancias-acumuladas-es-una-reclasificacion-del-patrimonio-que-no-genera-ingresos-ni-gastos-concepto-ctcp-2026-258": {
+    "fecha_detectado": "2026-12-01T00:32:21.835021+00:00",
+    "nivel": "🟠",
+    "titulo": "Llevar reservas ocasionales a ganancias acumuladas es una reclasificación del patrimonio que no genera ingresos ni gastos — Concepto CTCP 2026-258"
   },
   "accounter.co::https://accounter.co/normatividad/medidas-especiales-para-la-recuperacion-y-reactivacion-empresarial-decreto-1418-de-2026": {
     "fecha_detectado": "2026-09-22T15:51:46.190309+00:00",
@@ -814,6 +834,11 @@
     "nivel": "🟠",
     "titulo": "DIAN - Prográmese, cuatro martes de capacitación para entender el Sistema de Factura Electrónica"
   },
+  "accounter.co::https://accounter.co/noticias/actualidad/dian-recaudo-mas-de-31-billones-para-la-reconstruccion-de-los-municipios-afectados-por-el-sismo": {
+    "fecha_detectado": "2026-12-01T00:32:21.835096+00:00",
+    "nivel": "🟠",
+    "titulo": "DIAN recaudó más de $3,1 billones para la reconstrucción de los municipios afectados por el sismo"
+  },
   "accounter.co::https://accounter.co/noticias/actualidad/dian-su-factura-electronica-tiene-errores-o-no-reconoce-la-compra-le-explicamos-que-debe-hacer": {
     "fecha_detectado": "2026-11-03T18:45:11.923936+00:00",
     "nivel": "🟠",
@@ -968,6 +993,11 @@
     "fecha_detectado": "2026-09-30T01:40:38.581454+00:00",
     "nivel": "🟢",
     "titulo": "Agenda laboral (regulatoria) del Gobierno 2026-2030"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/amparan-derechos-de-trabajador-al-que-se-nego-teletrabajo-por-no-ser-madre": {
+    "fecha_detectado": "2026-12-01T00:32:21.389853+00:00",
+    "nivel": "🟢",
+    "titulo": "Amparan derechos de trabajador al que se negó teletrabajo por no ‘ser madre’"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/amparan-estabilidad-laboral-reforzada-por-maternidad-en-contratos-de-prestacion-de": {
     "fecha_detectado": "2026-11-10T18:59:06.907247+00:00",
@@ -1529,6 +1559,11 @@
     "nivel": "🔴",
     "titulo": "Conservadores plantean alternativas a reforma tributaria"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/cuidado-con-las-estafas-por-falsas-inconsistencias-y-saldos-favor-en-la": {
+    "fecha_detectado": "2026-12-01T00:32:21.389706+00:00",
+    "nivel": "🟢",
+    "titulo": "Cuidado con las estafas por falsas inconsistencias y saldos a favor en la declaración de renta"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/declaracion-de-renta-2026-quienes-deben-declarar-fechas-clave-y-como-evitar": {
     "fecha_detectado": "2026-09-19T20:25:53.114130+00:00",
     "nivel": "🟢",
@@ -1628,6 +1663,11 @@
     "fecha_detectado": "2026-10-06T17:31:03.160676+00:00",
     "nivel": "🟠",
     "titulo": "Dian toma medidas por aumento de solicitudes de devolución de IVA de vehículos híbridos y eléctricos"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/el-4-de-diciembre-vence-el-plazo-para-pagar-la-ultima-cuota-del-impuesto": {
+    "fecha_detectado": "2026-12-01T00:32:21.389751+00:00",
+    "nivel": "🔴",
+    "titulo": "El 4 de diciembre vence el plazo para pagar la última cuota del impuesto predial en Bogotá"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/el-impuesto-de-alumbrado-publico-y-los-estratos-residenciales-en-bogota": {
     "fecha_detectado": "2026-09-19T20:25:53.114153+00:00",
@@ -1794,10 +1834,20 @@
     "nivel": "🟢",
     "titulo": "Podcast Revista Impuestos: Tributación de los activos intangibles"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/presidente-se-reunira-con-congresistas-para-acordar-ponencia-de-reforma": {
+    "fecha_detectado": "2026-12-01T00:32:21.389734+00:00",
+    "nivel": "🔴",
+    "titulo": "Presidente se reunirá con congresistas para acordar ponencia de reforma tributaria"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/proyecto-de-norma-busca-garantizar-continuidad-de-operaciones-aduaneras-por": {
     "fecha_detectado": "2026-10-17T00:51:10.762261+00:00",
     "nivel": "🟢",
     "titulo": "Proyecto de norma busca garantizar continuidad de operaciones aduaneras por Urabá"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/recuerdan-reglas-para-conservar-documentos-del-sarlaft": {
+    "fecha_detectado": "2026-12-01T00:32:21.389765+00:00",
+    "nivel": "🟢",
+    "titulo": "Recuerdan reglas para conservar documentos del Sarlaft"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/reforma-tributaria-correcta": {
     "fecha_detectado": "2026-11-13T22:58:55.143240+00:00",
@@ -2098,6 +2148,11 @@
     "fecha_detectado": "2026-09-24T20:53:24.503889+00:00",
     "nivel": "🟠",
     "titulo": "Inspección tributaria, inspección contable y auto comisorio de la Dian"
+  },
+  "gerencie.com::https://www.gerencie.com/autorretencion.html": {
+    "fecha_detectado": "2026-12-01T00:32:22.258412+00:00",
+    "nivel": "🟢",
+    "titulo": "Autorretención en el impuesto a la renta"
   },
   "gerencie.com::https://www.gerencie.com/base-gravable-en-el-impuesto-sobre-las-ventas.html": {
     "fecha_detectado": "2026-09-20T00:28:15.507970+00:00",
@@ -3499,6 +3554,11 @@
     "nivel": "🟢",
     "titulo": "Sanción moratoria por no pago de cesantías"
   },
+  "gerencie.com::https://www.gerencie.com/sancion-por-informacion-exogena-o-medios-magneticos.html": {
+    "fecha_detectado": "2026-12-01T00:32:22.258381+00:00",
+    "nivel": "🟠",
+    "titulo": "Sanción por información exógena o por no enviar información a la Dian"
+  },
   "gerencie.com::https://www.gerencie.com/sanciones-disciplinarias-al-trabajador.html": {
     "fecha_detectado": "2026-10-02T01:51:04.114032+00:00",
     "nivel": "🟢",
@@ -4369,6 +4429,11 @@
     "nivel": "🟢",
     "titulo": "Responsabilidad 07 en el RUT: ¿Debes presentar información exógena aunque no hayas practicado retenciones?"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/retencion-en-la-fuente-2027/": {
+    "fecha_detectado": "2026-12-01T00:32:00.639152+00:00",
+    "nivel": "🟢",
+    "titulo": "Retención en la fuente 2027: ¿Qué actualizar en diciembre de 2026 y cómo preparar enero?"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/retencion-en-la-fuente-por-pagos-al-exterior/": {
     "fecha_detectado": "2026-10-07T18:02:59.304609+00:00",
     "nivel": "🟢",
@@ -4423,6 +4488,11 @@
     "fecha_detectado": "2026-09-19T20:25:50.411478+00:00",
     "nivel": "🟢",
     "titulo": "Tabla de retención en la fuente por IVA 2024"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/tarifas-y-cuantias-minimas-de-retencion-en-la-fuente/": {
+    "fecha_detectado": "2026-12-01T00:32:00.639109+00:00",
+    "nivel": "🟢",
+    "titulo": "Tarifas y cuantías mínimas de retención en la fuente 2026: todas las respuestas"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/utilidades-de-sucursales-extranjeras-en-colombia/": {
     "fecha_detectado": "2026-10-20T15:56:29.276487+00:00",
