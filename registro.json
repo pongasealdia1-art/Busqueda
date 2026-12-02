@@ -1029,6 +1029,11 @@
     "nivel": "🟢",
     "titulo": "ANÁLISIS: Cuando el territorio deja de ser frontera: la deslocalización territorial de la justicia laboral"
   },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/analisis-el-arbitraje-laboral-colombiano-ante-los-estandares-de-la-oit": {
+    "fecha_detectado": "2026-12-02T09:38:30.515690+00:00",
+    "nivel": "🟢",
+    "titulo": "ANÁLISIS: El arbitraje laboral colombiano ante los estándares de la OIT"
+  },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/analisis-el-proceso-de-levantamiento-de-fuero-sindical-y-su-aplicacion-extensiva": {
     "fecha_detectado": "2026-10-08T02:19:09.930683+00:00",
     "nivel": "🟢",
@@ -1549,6 +1554,11 @@
     "nivel": "🟢",
     "titulo": "Asambleas departamentales no pueden conceder beneficios tributarios en impuesto sobre vehículos automotores"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/asi-funcionara-la-videoatencion-de-la-dian-para-orientacion-aduanera": {
+    "fecha_detectado": "2026-12-02T09:38:30.515609+00:00",
+    "nivel": "🟠",
+    "titulo": "Así funcionará la 'videoatención' de la Dian para orientación aduanera"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/asi-se-verifica-si-una-factura-electronica-fue-validada-por-la-dian": {
     "fecha_detectado": "2026-10-28T17:31:54.065201+00:00",
     "nivel": "🟠",
@@ -1568,6 +1578,11 @@
     "fecha_detectado": "2026-10-28T21:58:26.982883+00:00",
     "nivel": "🟢",
     "titulo": "Cobertura del contrato de seguro no se extiende a riesgos cuyas sanciones el ordenamiento prohíbe trasladar"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/confirman-rechazo-de-costos-en-renta-por-compras-proveedores-del-regimen": {
+    "fecha_detectado": "2026-12-02T09:38:30.515554+00:00",
+    "nivel": "🟢",
+    "titulo": "Confirman rechazo de costos en renta por compras a proveedores del régimen simplificado no inscritos en el RUT"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/conservadores-plantean-alternativas-reforma-tributaria": {
     "fecha_detectado": "2026-11-25T01:43:19.566177+00:00",
@@ -1788,6 +1803,11 @@
     "fecha_detectado": "2026-09-19T20:25:53.114170+00:00",
     "nivel": "🟢",
     "titulo": "La reducción del recaudo tributario y el uso de medios electrónicos"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/minhacienda-descarta-impuesto-de-renta-para-trabajadores-que-reciban-35": {
+    "fecha_detectado": "2026-12-02T09:38:30.515593+00:00",
+    "nivel": "🟢",
+    "titulo": "Minhacienda descarta impuesto de renta para trabajadores que reciban $ 3,5 millones mensuales"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/mintransporte-propone-las-bases-para-el-impuesto-de-vehiculos-del-2027": {
     "fecha_detectado": "2026-11-24T21:38:56.667586+00:00",
@@ -2613,6 +2633,11 @@
     "fecha_detectado": "2026-11-13T22:58:55.565377+00:00",
     "nivel": "🟢",
     "titulo": "¿Cuánto cuesta un trabajador con salario mínimo?"
+  },
+  "gerencie.com::https://www.gerencie.com/declaracion-del-impuesto-a-las-ventas.html": {
+    "fecha_detectado": "2026-12-02T09:38:30.886227+00:00",
+    "nivel": "🟢",
+    "titulo": "Declaración de IVA: quiénes la presentan, periodos y cuándo se paga"
   },
   "gerencie.com::https://www.gerencie.com/deduccion-por-perdida-de-inventarios.html": {
     "fecha_detectado": "2026-11-14T21:46:29.137041+00:00",
@@ -3489,6 +3514,11 @@
     "nivel": "🟢",
     "titulo": "Responsables y no responsables de IVA: requisitos y topes en 2026"
   },
+  "gerencie.com::https://www.gerencie.com/retencion-en-la-fuente-a-trabajadores-independientes.html": {
+    "fecha_detectado": "2026-12-02T09:38:30.886199+00:00",
+    "nivel": "🟢",
+    "titulo": "Retención en la fuente a trabajadores independientes"
+  },
   "gerencie.com::https://www.gerencie.com/retencion-en-la-fuente-en-los-ingresos-recibidos-para-terceros.html": {
     "fecha_detectado": "2026-09-25T16:02:59.994171+00:00",
     "nivel": "🟢",
@@ -4209,6 +4239,21 @@
     "nivel": "🔴",
     "titulo": "Calendario Tributario"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/calendario-tributario-2026/": {
+    "fecha_detectado": "2026-12-02T09:38:28.004979+00:00",
+    "nivel": "🔴",
+    "titulo": "Calendario tributario 2026"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/derecho-laboral/": {
+    "fecha_detectado": "2026-12-02T09:38:28.004859+00:00",
+    "nivel": "🟢",
+    "titulo": "Derecho laboral"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/": {
+    "fecha_detectado": "2026-12-02T09:38:28.004972+00:00",
+    "nivel": "🟢",
+    "titulo": "Calendarios tributarios"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/ambito-de-aplicacion-del-decreto-1419-de-2026/": {
     "fecha_detectado": "2026-09-23T15:41:14.603730+00:00",
     "nivel": "🟠",
@@ -4524,6 +4569,11 @@
     "nivel": "🟢",
     "titulo": "UVT 2027 en Colombia: Valor estimado, cálculo y topes tributarios"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/vencimientos-de-obligaciones-fiscales-en-diciembre/": {
+    "fecha_detectado": "2026-12-02T09:38:28.004896+00:00",
+    "nivel": "🟠",
+    "titulo": "Vencimientos tributarios de diciembre de 2026 en Colombia: Fechas DIAN y checklist de cierre"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/vencimientos-de-obligaciones-fiscales-en-noviembre/": {
     "fecha_detectado": "2026-10-29T17:42:12.066704+00:00",
     "nivel": "🟠",
@@ -4533,6 +4583,11 @@
     "fecha_detectado": "2026-09-29T21:36:46.369997+00:00",
     "nivel": "🟠",
     "titulo": "¿Qué obligaciones fiscales vencen en octubre de 2026? Calendario DIAN, retenciones y alivios del Decreto 1419"
+  },
+  "siemprealdia.co::https://www.alegra.com/colombia/contabilidad/": {
+    "fecha_detectado": "2026-12-02T09:38:28.004931+00:00",
+    "nivel": "🟢",
+    "titulo": "Software contable"
   },
   "valoraanalitik.com::https://www.valoraanalitik.com/banco-de-bogota-integra-plenamente-a-los-clientes-de-itau-asi-puede-activar-los-nuevos-servicios/": {
     "fecha_detectado": "2026-09-19T20:25:58.204148+00:00",
