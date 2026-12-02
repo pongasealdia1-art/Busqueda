@@ -319,6 +319,11 @@
     "nivel": "🟠",
     "titulo": "El empleador no puede exigir la historia clínica ni la epicrisis sin autorización del trabajador — Concepto MinTrabajo 24598 de 2026"
   },
+  "accounter.co::https://accounter.co/normatividad/el-impuesto-minimo-complementario-dmtt-pagado-en-el-exterior-se-descuenta-en-colombia-solo-en-la-parte-atribuible-a-los-dividendos-recibidos-concepto-dian-19346-de-2026": {
+    "fecha_detectado": "2026-12-02T14:41:03.861386+00:00",
+    "nivel": "🟠",
+    "titulo": "El impuesto mínimo complementario (DMTT) pagado en el exterior se descuenta en Colombia solo en la parte atribuible a los dividendos recibidos — Concepto DIAN 19346 de 2026"
+  },
   "accounter.co::https://accounter.co/normatividad/el-subsidio-de-vivienda-que-recibe-una-persona-natural-no-paga-renta-la-dian-reconsidera-el-concepto-3315-de-2024-concepto-dian-021133-int-2029-de-2026": {
     "fecha_detectado": "2026-11-25T20:46:59.510289+00:00",
     "nivel": "🟠",
@@ -514,6 +519,11 @@
     "nivel": "🟠",
     "titulo": "Llevar reservas ocasionales a ganancias acumuladas es una reclasificación del patrimonio que no genera ingresos ni gastos — Concepto CTCP 2026-258"
   },
+  "accounter.co::https://accounter.co/normatividad/los-rendimientos-de-cuentas-de-ahorro-de-residentes-en-francia-son-intereses-del-convenio-y-colombia-puede-gravarlos-hasta-el-10-concepto-dian-19351-de-2026": {
+    "fecha_detectado": "2026-12-02T14:41:03.861342+00:00",
+    "nivel": "🟠",
+    "titulo": "Los rendimientos de cuentas de ahorro de residentes en Francia son intereses del convenio y Colombia puede gravarlos hasta el 10% — Concepto DIAN 19351 de 2026"
+  },
   "accounter.co::https://accounter.co/normatividad/medidas-especiales-para-la-recuperacion-y-reactivacion-empresarial-decreto-1418-de-2026": {
     "fecha_detectado": "2026-09-22T15:51:46.190309+00:00",
     "nivel": "🟡",
@@ -698,6 +708,11 @@
     "fecha_detectado": "2026-11-27T20:24:55.980904+00:00",
     "nivel": "🟠",
     "titulo": "Turnos del artículo 165 del CST y trabajo habitual u ocasional en días de descanso obligatorio — Concepto MinTrabajo 25729 de 2026"
+  },
+  "accounter.co::https://accounter.co/normatividad/una-donacion-hecha-a-la-cuenta-personal-de-un-tercero-no-da-derecho-al-descuento-del-25-del-art-257-del-et-concepto-dian-20527-de-2026": {
+    "fecha_detectado": "2026-12-02T14:41:03.861412+00:00",
+    "nivel": "🟠",
+    "titulo": "Una donación hecha a la cuenta personal de un tercero no da derecho al descuento del 25% del art. 257 del ET — Concepto DIAN 20527 de 2026"
   },
   "accounter.co::https://accounter.co/normatividad/una-eps-del-rte-puede-destinar-el-excedente-al-fortalecimiento-patrimonial-solo-si-es-una-inversion-real-y-documentada-y-las-asignaciones-permanentes-conservan-su-finalidad-concepto-dian-17": {
     "fecha_detectado": "2026-11-10T18:59:09.913871+00:00",
@@ -2119,6 +2134,11 @@
     "nivel": "🟢",
     "titulo": "Diferencia en cambio en las NIIF: cómo se reconoce y se ajusta"
   },
+  "gerencie.com::https://www.gerencie.com/algunas-entidades-sin-animo-de-lucro-deben-declarar-renta.html": {
+    "fecha_detectado": "2026-12-02T14:41:04.208208+00:00",
+    "nivel": "🟢",
+    "titulo": "Declaración de renta de las entidades sin ánimo de lucro – Fundaciones y asociaciones"
+  },
   "gerencie.com::https://www.gerencie.com/anticipos-pagados-por-el-cliente-y-su-tratamiento-tributario.html": {
     "fecha_detectado": "2026-10-04T02:12:09.587758+00:00",
     "nivel": "🟢",
@@ -2523,6 +2543,11 @@
     "fecha_detectado": "2026-11-24T21:38:57.566641+00:00",
     "nivel": "🟢",
     "titulo": "Cómo se calculan las semanas cotizadas a pensión"
+  },
+  "gerencie.com::https://www.gerencie.com/como-se-debe-actualizar-el-rut-de-una-sucesion-iliquida.html": {
+    "fecha_detectado": "2026-12-02T14:41:04.208150+00:00",
+    "nivel": "🟢",
+    "titulo": "NIT y RUT de la sucesión ilíquida: cómo se actualizan y qué pasa con las declaraciones del fallecido"
   },
   "gerencie.com::https://www.gerencie.com/compartibilidad-pensional.html": {
     "fecha_detectado": "2026-09-30T21:37:31.865010+00:00",
@@ -3624,6 +3649,11 @@
     "nivel": "🟢",
     "titulo": "¿Se pierde la pensión de sobrevivientes por casarse de nuevo?"
   },
+  "gerencie.com::https://www.gerencie.com/se-pueden-declarar-aportes-a-seguridad-social-que-no-se-pagaron.html": {
+    "fecha_detectado": "2026-12-02T14:41:04.208186+00:00",
+    "nivel": "🟢",
+    "titulo": "Aportes a seguridad social no pagados o pagados al año siguiente: en qué año se declaran"
+  },
   "gerencie.com::https://www.gerencie.com/seguridad-social-de-los-conductores-de-servicio-publico.html": {
     "fecha_detectado": "2026-09-26T00:58:57.537039+00:00",
     "nivel": "🟢",
@@ -4274,6 +4304,11 @@
     "nivel": "🟠",
     "titulo": "Declaración de renta de personas naturales bajo la lupa de la DIAN: Cruces que pueden revelar inconsistencias"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/beneficio-de-auditoria-con-perdidas-fiscales/": {
+    "fecha_detectado": "2026-12-02T14:41:01.595598+00:00",
+    "nivel": "🟠",
+    "titulo": "Beneficio de auditoría con pérdidas fiscales compensadas: ¿Cuándo aplica según la DIAN?"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/bienes-gravados-exentos-y-excluidos-de-iva/": {
     "fecha_detectado": "2026-09-19T20:25:50.411524+00:00",
     "nivel": "🟢",
@@ -4288,6 +4323,16 @@
     "fecha_detectado": "2026-09-21T17:18:23.147958+00:00",
     "nivel": "🟠",
     "titulo": "Calendario de nómina electrónica 2026: Fechas límite de transmisión a la DIAN y controles para el contador"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/calendario-tributario-2027/": {
+    "fecha_detectado": "2026-12-02T14:41:01.595628+00:00",
+    "nivel": "🔴",
+    "titulo": "Calendario tributario 2027 en Colombia: Fechas de vencimiento DIAN por NIT"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/calendario-tributario-de-cali/": {
+    "fecha_detectado": "2026-12-02T14:41:01.595641+00:00",
+    "nivel": "🔴",
+    "titulo": "Calendario tributario de Cali 2026: fechas clave, plazos ampliados y qué queda por pagar"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/cesantias-y-cuentas-afc/": {
     "fecha_detectado": "2026-10-05T19:51:26.412176+00:00",
