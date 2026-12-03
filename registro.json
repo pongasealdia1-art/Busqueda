@@ -4344,6 +4344,11 @@
     "nivel": "🟢",
     "titulo": "Derecho laboral"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/herramientas/calendario-tributario-2027/": {
+    "fecha_detectado": "2026-12-03T21:53:06.789425+00:00",
+    "nivel": "🔴",
+    "titulo": "Calendario tributario 2027"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/": {
     "fecha_detectado": "2026-12-02T09:38:28.004972+00:00",
     "nivel": "🟢",
@@ -4563,6 +4568,11 @@
     "fecha_detectado": "2026-11-27T20:24:50.356225+00:00",
     "nivel": "🟢",
     "titulo": "¿Quién debe declarar renta por el año gravable 2026? Topes, casos y calendario"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/principales-indicadores-tributarios/": {
+    "fecha_detectado": "2026-12-03T21:53:06.789530+00:00",
+    "nivel": "🟢",
+    "titulo": "Principales indicadores tributarios 2027 en Colombia: UVT, topes, sanciones y retenciones"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/productos-excluidos-de-iva/": {
     "fecha_detectado": "2026-11-26T20:38:53.281270+00:00",
