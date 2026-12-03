@@ -4139,6 +4139,11 @@
     "nivel": "🟢",
     "titulo": "Vehículos eléctricos con certificación de la UPME deben venderse sin IVA"
   },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/beneficios-tributarios-derivados-del-programa-de-siembra-de-arboles/": {
+    "fecha_detectado": "2026-12-03T19:08:18.970238+00:00",
+    "nivel": "🟢",
+    "titulo": "Beneficios tributarios derivados del programa de siembra de árboles"
+  },
   "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/informacion-para-empresas/2026/09/concejo-de-bogota-aprobo-reforma-tributaria-que-recaudara-108-billones/": {
     "fecha_detectado": "2026-09-30T17:07:20.060196+00:00",
     "nivel": "🔴",
@@ -4398,6 +4403,11 @@
     "fecha_detectado": "2026-12-02T14:41:01.595641+00:00",
     "nivel": "🔴",
     "titulo": "Calendario tributario de Cali 2026: fechas clave, plazos ampliados y qué queda por pagar"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/calendario-tributario-distrital-de-bogota/": {
+    "fecha_detectado": "2026-12-03T19:08:16.885901+00:00",
+    "nivel": "🔴",
+    "titulo": "Calendario tributario de Bogotá 2026: ¿qué vence en diciembre y qué llega en 2027?"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/calendario-tributario-distrital-de-medellin/": {
     "fecha_detectado": "2026-12-03T14:00:27.462165+00:00",
