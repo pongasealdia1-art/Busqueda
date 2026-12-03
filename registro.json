@@ -319,6 +319,11 @@
     "nivel": "🟠",
     "titulo": "El empleador no puede exigir la historia clínica ni la epicrisis sin autorización del trabajador — Concepto MinTrabajo 24598 de 2026"
   },
+  "accounter.co::https://accounter.co/normatividad/el-icui-se-causa-en-la-primera-venta-retiro-de-inventario-o-transferencia-de-dominio-del-producto-gravado-aun-bajo-maquila-franquicia-o-servicio-de-restaurante-concepto-dian-19212-de-2026": {
+    "fecha_detectado": "2026-12-03T14:00:30.258942+00:00",
+    "nivel": "🟠",
+    "titulo": "El ICUI se causa en la primera venta, retiro de inventario o transferencia de dominio del producto gravado, aun bajo maquila, franquicia o servicio de restaurante — Concepto DIAN 19212 de 2026"
+  },
   "accounter.co::https://accounter.co/normatividad/el-impuesto-minimo-complementario-dmtt-pagado-en-el-exterior-se-descuenta-en-colombia-solo-en-la-parte-atribuible-a-los-dividendos-recibidos-concepto-dian-19346-de-2026": {
     "fecha_detectado": "2026-12-02T14:41:03.861386+00:00",
     "nivel": "🟠",
@@ -444,6 +449,11 @@
     "nivel": "🟠",
     "titulo": "Inversión con influencia significativa se clasifica como asociada y se mide según la Sección 14 de la NIIF para las Pymes — Concepto CTCP 2026-249"
   },
+  "accounter.co::https://accounter.co/normatividad/la-certificacion-del-gestor-de-un-consorcio-o-union-temporal-no-es-prueba-unica-los-participes-deben-conservar-sus-soportes-oficio-dian-19133-de-2026": {
+    "fecha_detectado": "2026-12-03T14:00:30.258874+00:00",
+    "nivel": "🟠",
+    "titulo": "La certificación del gestor de un consorcio o unión temporal no es prueba única: los partícipes deben conservar sus soportes — Oficio DIAN 19133 de 2026"
+  },
   "accounter.co::https://accounter.co/normatividad/la-deduccion-de-72-uvt-por-dependiente-no-se-reconoce-proporcionalmente-dentro-del-ano-gravable-concepto-dian-17001-de-2026": {
     "fecha_detectado": "2026-10-29T17:42:16.634879+00:00",
     "nivel": "🟠",
@@ -518,6 +528,11 @@
     "fecha_detectado": "2026-12-01T00:32:21.835021+00:00",
     "nivel": "🟠",
     "titulo": "Llevar reservas ocasionales a ganancias acumuladas es una reclasificación del patrimonio que no genera ingresos ni gastos — Concepto CTCP 2026-258"
+  },
+  "accounter.co::https://accounter.co/normatividad/los-contratos-de-importacion-de-tecnologia-pueden-registrarse-ante-la-dian-con-firma-digital-o-electronica-concepto-dian-19134-de-2026": {
+    "fecha_detectado": "2026-12-03T14:00:30.258911+00:00",
+    "nivel": "🟠",
+    "titulo": "Los contratos de importación de tecnología pueden registrarse ante la DIAN con firma digital o electrónica — Concepto DIAN 19134 de 2026"
   },
   "accounter.co::https://accounter.co/normatividad/los-rendimientos-de-cuentas-de-ahorro-de-residentes-en-francia-son-intereses-del-convenio-y-colombia-puede-gravarlos-hasta-el-10-concepto-dian-19351-de-2026": {
     "fecha_detectado": "2026-12-02T14:41:03.861342+00:00",
@@ -914,6 +929,11 @@
     "nivel": "🟢",
     "titulo": "Hacienda Bogota - Un salvavidas para ponerse al día con Bogotá: alivios del 60 % para impuestos y otras deudas con el Distrito"
   },
+  "accounter.co::https://accounter.co/noticias/actualidad/infobae-que-impuestos-salieron-y-cuales-quedaron-en-la-reforma-tributaria-de-la-ley-de-rescate": {
+    "fecha_detectado": "2026-12-03T14:00:30.258949+00:00",
+    "nivel": "🔴",
+    "titulo": "Infobae - Qué impuestos salieron y cuáles quedaron en la reforma tributaria de la Ley de Rescate"
+  },
   "accounter.co::https://accounter.co/noticias/actualidad/la-republica-la-dian-aclaro-que-morosos-de-todo-el-pais-podran-pagar-solo-15-de-sus-sanciones": {
     "fecha_detectado": "2026-09-24T16:02:15.073677+00:00",
     "nivel": "🟠",
@@ -1088,6 +1108,11 @@
     "fecha_detectado": "2026-11-18T23:40:38.604372+00:00",
     "nivel": "🟢",
     "titulo": "ANÁLISIS: Menos mapa y más brújula: lo que la Sala de Casación Laboral viene diciendo en derecho colectivo del trabajo"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/beneficio-crea-empleo-incentivara-contrataciones-formales": {
+    "fecha_detectado": "2026-12-03T14:00:29.974165+00:00",
+    "nivel": "🟢",
+    "titulo": "Beneficio “Crea empleo” incentivará contrataciones formales"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/con-cifra-de-crecimiento-economico-del-21-se-instala-mesa-de-negociacion-del": {
     "fecha_detectado": "2026-11-27T20:24:55.365988+00:00",
@@ -1384,6 +1409,11 @@
     "nivel": "🟢",
     "titulo": "Seis entidades del Gobierno analizan cifras para definición del salario mínimo"
   },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/sena-debera-pagar-derechos-laborales-instructora-contratada-por-mas-de-seis-anos": {
+    "fecha_detectado": "2026-12-03T14:00:29.974192+00:00",
+    "nivel": "🟢",
+    "titulo": "Sena deberá pagar derechos laborales a instructora contratada por más de seis años por prestación de servicios"
+  },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/silvia-pension-de-sobrevivientes-un-respaldo-economico-tras-la-muerte-del-afiliado": {
     "fecha_detectado": "2026-10-10T16:29:28.329663+00:00",
     "nivel": "🟢",
@@ -1559,6 +1589,11 @@
     "nivel": "🟢",
     "titulo": "ANÁLISIS: Razones y pretextos: el debate sobre las exenciones tributarias de jueces y magistrados"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/andi-advierte-que-elevar-impuesto-de-renta-empresarial-al-40-afectaria": {
+    "fecha_detectado": "2026-12-03T14:00:29.974089+00:00",
+    "nivel": "🟢",
+    "titulo": "Andi advierte que elevar impuesto de renta empresarial al 40 % afectaría inversión y empleo"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/anulan-doctrina-de-la-dian-y-aclaran-aplicacion-de-umbrales-en-autorretencion": {
     "fecha_detectado": "2026-10-02T21:32:22.165486+00:00",
     "nivel": "🟠",
@@ -1593,6 +1628,11 @@
     "fecha_detectado": "2026-10-28T21:58:26.982883+00:00",
     "nivel": "🟢",
     "titulo": "Cobertura del contrato de seguro no se extiende a riesgos cuyas sanciones el ordenamiento prohíbe trasladar"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/concilian-reforma-al-impuesto-al-consumo-de-productos-con-nicotina": {
+    "fecha_detectado": "2026-12-03T14:00:29.974052+00:00",
+    "nivel": "🟢",
+    "titulo": "Concilian reforma al impuesto al consumo de productos con nicotina"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/confirman-rechazo-de-costos-en-renta-por-compras-proveedores-del-regimen": {
     "fecha_detectado": "2026-12-02T09:38:30.515554+00:00",
@@ -1633,6 +1673,11 @@
     "fecha_detectado": "2026-09-24T20:53:21.201631+00:00",
     "nivel": "🟠",
     "titulo": "Dian aclara alcance nacional de algunas medidas tributarias de la emergencia por terremoto"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/dian-aclara-como-aplicar-exclusion-del-iva-en-vehiculos-nuevos-hibridos-y": {
+    "fecha_detectado": "2026-12-03T14:00:29.974071+00:00",
+    "nivel": "🟠",
+    "titulo": "Dian aclara cómo aplicar exclusión del IVA en vehículos nuevos híbridos y eléctricos"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/dian-adopta-medidas-cautelares-sobre-mercancias-avaluadas-en-108621-millones": {
     "fecha_detectado": "2026-11-10T22:37:58.736650+00:00",
@@ -1883,6 +1928,11 @@
     "fecha_detectado": "2026-09-19T20:25:53.113978+00:00",
     "nivel": "🟢",
     "titulo": "Podcast Revista Impuestos: Tributación de los activos intangibles"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/ponencia-de-reforma-tributaria-tiene-46-articulos-nuevos": {
+    "fecha_detectado": "2026-12-03T14:00:29.973905+00:00",
+    "nivel": "🔴",
+    "titulo": "Ponencia de reforma tributaria tiene 46 artículos nuevos"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/presidente-se-reunira-con-congresistas-para-acordar-ponencia-de-reforma": {
     "fecha_detectado": "2026-12-01T00:32:21.389734+00:00",
@@ -2959,6 +3009,11 @@
     "nivel": "🟢",
     "titulo": "Trabajador independiente: ¿declarar renta exenta o costos y deducciones?"
   },
+  "gerencie.com::https://www.gerencie.com/herencias-y-legados-y-su-tratamiento-tributario.html": {
+    "fecha_detectado": "2026-12-03T14:00:30.630666+00:00",
+    "nivel": "🟢",
+    "titulo": "Impuestos en herencias y legados: cómo se declaran"
+  },
   "gerencie.com::https://www.gerencie.com/impuesto-a-cargo-que-es-y-como-se-calcula.html": {
     "fecha_detectado": "2026-10-23T16:01:38.393245+00:00",
     "nivel": "🟢",
@@ -3483,6 +3538,11 @@
     "fecha_detectado": "2026-09-25T00:57:13.987531+00:00",
     "nivel": "🟢",
     "titulo": "Vía gubernativa y su agotamiento: qué es y por qué importa"
+  },
+  "gerencie.com::https://www.gerencie.com/que-es-una-ganancia-ocasional.html": {
+    "fecha_detectado": "2026-12-03T14:00:30.630638+00:00",
+    "nivel": "🟢",
+    "titulo": "Impuesto a las ganancias ocasionales"
   },
   "gerencie.com::https://www.gerencie.com/que-se-entiende-por-sueldo-basico.html": {
     "fecha_detectado": "2026-09-29T17:09:30.690069+00:00",
@@ -4329,10 +4389,20 @@
     "nivel": "🔴",
     "titulo": "Calendario tributario 2027 en Colombia: Fechas de vencimiento DIAN por NIT"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/calendario-tributario-de-barranquilla/": {
+    "fecha_detectado": "2026-12-03T14:00:27.462196+00:00",
+    "nivel": "🔴",
+    "titulo": "Calendario tributario de Barranquilla 2026: fechas clave, qué queda por pagar y qué viene en 2027"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/calendario-tributario-de-cali/": {
     "fecha_detectado": "2026-12-02T14:41:01.595641+00:00",
     "nivel": "🔴",
     "titulo": "Calendario tributario de Cali 2026: fechas clave, plazos ampliados y qué queda por pagar"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/calendario-tributario-distrital-de-medellin/": {
+    "fecha_detectado": "2026-12-03T14:00:27.462165+00:00",
+    "nivel": "🔴",
+    "titulo": "Calendario tributario de Medellín 2026: qué vence en diciembre y qué viene en 2027"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/cesantias-y-cuentas-afc/": {
     "fecha_detectado": "2026-10-05T19:51:26.412176+00:00",
