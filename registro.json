@@ -1539,6 +1539,11 @@
     "nivel": "🟢",
     "titulo": "Divulgan dato de DTF aplicable a bonos pensionales para septiembre"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/comercial/gobierno-propone-incentivos-tributarios-para-atraer-inversion-privada-municipios": {
+    "fecha_detectado": "2026-12-04T19:59:49.228723+00:00",
+    "nivel": "🟢",
+    "titulo": "Gobierno propone incentivos tributarios para atraer inversión privada a municipios afectados por terremoto"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/comercial/supersociedades-delega-funciones": {
     "fecha_detectado": "2026-09-30T01:40:38.581312+00:00",
     "nivel": "🟢",
@@ -4199,6 +4204,11 @@
     "nivel": "🟢",
     "titulo": "Beneficios tributarios derivados del programa de siembra de árboles"
   },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/las-retenciones-asumidas-economicamente-no-pueden-deducirse-en-renta/": {
+    "fecha_detectado": "2026-12-04T19:59:48.870358+00:00",
+    "nivel": "🟢",
+    "titulo": "Las retenciones asumidas económicamente no pueden deducirse en renta"
+  },
   "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/informacion-para-empresas/2026/09/concejo-de-bogota-aprobo-reforma-tributaria-que-recaudara-108-billones/": {
     "fecha_detectado": "2026-09-30T17:07:20.060196+00:00",
     "nivel": "🔴",
@@ -4328,6 +4338,11 @@
     "fecha_detectado": "2026-11-05T19:10:09.579189+00:00",
     "nivel": "🟢",
     "titulo": "Tope de activos para tener revisor fiscal en sociedades en liquidación"
+  },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/informacion-para-empresas/2026/12/plazos-y-las-condiciones-para-conservar-la-documentacion-del-sarlaft/": {
+    "fecha_detectado": "2026-12-04T19:59:48.870321+00:00",
+    "nivel": "🟢",
+    "titulo": "Plazos y las condiciones para conservar la documentación del SARLAFT"
   },
   "nexiamya.com.co::https://nexiamya.com.co/liquidacion-de-impuestos": {
     "fecha_detectado": "2026-09-19T20:25:55.897045+00:00",
