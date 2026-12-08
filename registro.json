@@ -484,10 +484,20 @@
     "nivel": "🟠",
     "titulo": "La depreciación no integra el presupuesto de la propiedad horizontal — Concepto CTCP 2026-0195"
   },
+  "accounter.co::https://accounter.co/normatividad/la-dian-puede-imponer-la-sancion-por-no-declarar-aunque-el-auto-declarativo-este-en-discusion-judicial-la-buena-fe-no-la-excluye-sentencia-30716-de-2026": {
+    "fecha_detectado": "2026-12-08T00:54:54.711178+00:00",
+    "nivel": "🟠",
+    "titulo": "La DIAN puede imponer la sanción por no declarar aunque el autodeclarativo esté en discusión judicial; la buena fe no la excluye — Sentencia 30716 de 2026"
+  },
   "accounter.co::https://accounter.co/normatividad/la-exclusion-del-regimen-zese-opera-por-incumplimiento-de-requisitos-sin-depender-de-un-mayor-impuesto-ni-de-resolucion-autonoma-concepto-dian-16556-de-2026": {
     "fecha_detectado": "2026-10-29T17:42:16.634915+00:00",
     "nivel": "🟠",
     "titulo": "La exclusión del régimen ZESE opera por incumplimiento de requisitos, sin depender de un mayor impuesto ni de resolución autónoma — Concepto DIAN 16556 de 2026"
+  },
+  "accounter.co::https://accounter.co/normatividad/la-exclusion-del-simple-por-no-pagar-no-es-automatica-si-el-incumplimiento-obedecio-a-caso-fortuito-o-fuerza-mayor-concepto-dian-20261-de-2026": {
+    "fecha_detectado": "2026-12-08T00:54:54.711153+00:00",
+    "nivel": "🟠",
+    "titulo": "La exclusión del SIMPLE por no pagar no es automática si el incumplimiento obedeció a caso fortuito o fuerza mayor — Concepto DIAN 20261 de 2026"
   },
   "accounter.co::https://accounter.co/normatividad/la-ley-2213-de-2022-solo-complementa-y-no-flexibiliza-el-regimen-de-notificaciones-del-et-concepto-dian-16343-de-2026": {
     "fecha_detectado": "2026-10-26T17:47:02.207135+00:00",
@@ -1194,6 +1204,11 @@
     "nivel": "🟡",
     "titulo": "Decreto modificaría normas sobre prevención del acoso laboral"
   },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/demora-en-negociacion-colectiva-no-extingue-automaticamente-el-fuero": {
+    "fecha_detectado": "2026-12-08T00:54:54.539053+00:00",
+    "nivel": "🟢",
+    "titulo": "Demora en negociación colectiva no extingue automáticamente el fuero circunstancial"
+  },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/derogan-resolucion-que-cambio-requisitos-para-prestadores-de-salud": {
     "fecha_detectado": "2026-09-19T20:25:53.114357+00:00",
     "nivel": "🟡",
@@ -1323,6 +1338,11 @@
     "fecha_detectado": "2026-09-19T20:25:53.114433+00:00",
     "nivel": "🟢",
     "titulo": "Juez no define gravedad de faltas previstas en el reglamento interno de trabajo, salvo vaguedad"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/la-palabra-que-incomoda-en-el-derecho-del-trabajo-colombiano": {
+    "fecha_detectado": "2026-12-08T00:54:54.539036+00:00",
+    "nivel": "🟢",
+    "titulo": "La palabra que incomoda en el derecho del trabajo colombiano"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/la-reduccion-del-impuesto-sobre-la-renta-podria-beneficiar-algunas-companias-pero": {
     "fecha_detectado": "2026-11-20T19:20:57.450094+00:00",
@@ -1463,6 +1483,11 @@
     "fecha_detectado": "2026-12-03T14:00:29.974192+00:00",
     "nivel": "🟢",
     "titulo": "Sena deberá pagar derechos laborales a instructora contratada por más de seis años por prestación de servicios"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/si-enfermedad-laboral-desencadena-trastornos-sicologicos-o-mentales-estos": {
+    "fecha_detectado": "2026-12-08T00:54:54.539014+00:00",
+    "nivel": "🟢",
+    "titulo": "Si enfermedad laboral desencadena trastornos sicológicos o mentales, estos conservan origen laboral"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/silvia-pension-de-sobrevivientes-un-respaldo-economico-tras-la-muerte-del-afiliado": {
     "fecha_detectado": "2026-10-10T16:29:28.329663+00:00",
@@ -2658,6 +2683,11 @@
     "fecha_detectado": "2026-09-26T00:58:57.537074+00:00",
     "nivel": "🟢",
     "titulo": "Seguridad social en personas naturales que contratan empleados"
+  },
+  "gerencie.com::https://www.gerencie.com/como-opera-el-impuesto-por-ganancia-ocasional-en-rifas-y-sorteos.html": {
+    "fecha_detectado": "2026-12-08T00:54:55.028457+00:00",
+    "nivel": "🟢",
+    "titulo": "Impuesto por ganancia ocasional en rifas, loterías y sorteos"
   },
   "gerencie.com::https://www.gerencie.com/como-saber-si-soy-responsable-del-iva.html": {
     "fecha_detectado": "2026-09-25T00:57:13.987595+00:00",
@@ -3974,6 +4004,11 @@
     "nivel": "🟢",
     "titulo": "Simplificación del sistema tributario de Colombia: una reforma que tenemos pendiente"
   },
+  "incp.org.co::https://incp.org.co/publicaciones/2026/12/nuevo-plazo-para-comentar-la-propuesta-de-incorporacion-de-las-niif-s/": {
+    "fecha_detectado": "2026-12-08T00:54:54.126083+00:00",
+    "nivel": "🟢",
+    "titulo": "Nuevo plazo para comentar la propuesta de incorporación de las NIIF S"
+  },
   "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/estandares-internacionales/2026/09/ocde-reformas-tributarias-de-2025-reflejan-un-giro-hacia-el-fortalecimiento-del-recaudo-y-los-incentivos-a-la-inversion/": {
     "fecha_detectado": "2026-09-19T20:25:52.386151+00:00",
     "nivel": "🟢",
@@ -4223,6 +4258,11 @@
     "fecha_detectado": "2026-12-04T19:59:48.870358+00:00",
     "nivel": "🟢",
     "titulo": "Las retenciones asumidas económicamente no pueden deducirse en renta"
+  },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/mintransporte-fijo-las-bases-gravables-del-impuesto-sobre-vehiculos-automotores-para-2027/": {
+    "fecha_detectado": "2026-12-08T00:54:54.126055+00:00",
+    "nivel": "🟢",
+    "titulo": "Mintransporte fijó las bases gravables del impuesto sobre vehículos automotores para 2027"
   },
   "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/informacion-para-empresas/2026/09/concejo-de-bogota-aprobo-reforma-tributaria-que-recaudara-108-billones/": {
     "fecha_detectado": "2026-09-30T17:07:20.060196+00:00",
@@ -4609,6 +4649,11 @@
     "nivel": "🟠",
     "titulo": "¿La propiedad horizontal debe pagar impuesto al patrimonio? Esto aclaró la DIAN"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/impuesto-al-patrimonio/": {
+    "fecha_detectado": "2026-12-08T00:54:52.512027+00:00",
+    "nivel": "🟢",
+    "titulo": "Impuesto al patrimonio 2026: ¿Cuáles son los obligados, las tarifas y plazos aplicables?"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/indices-de-coherencia-tributaria-personas-juridicas/": {
     "fecha_detectado": "2026-09-19T20:25:50.411294+00:00",
     "nivel": "🟢",
@@ -4623,6 +4668,11 @@
     "fecha_detectado": "2026-10-06T17:31:01.026791+00:00",
     "nivel": "🟠",
     "titulo": "Intereses por ajustes en los anticipos del SIMPLE: ¿Cómo se calculan según la DIAN?"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/iva-en-licores/": {
+    "fecha_detectado": "2026-12-08T00:54:52.512039+00:00",
+    "nivel": "🟢",
+    "titulo": "IVA en licores en Colombia: Tarifa para 2026 y casos prácticos"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/liquidacion-oficial-de-revision-dian/": {
     "fecha_detectado": "2026-09-30T01:40:36.186991+00:00",
@@ -4768,6 +4818,11 @@
     "fecha_detectado": "2026-09-19T20:25:50.411322+00:00",
     "nivel": "🟠",
     "titulo": "Sanciones en la declaración de renta de personas naturales: Guía práctica para evitarlas y responder ante la DIAN"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/sobretasa-de-renta/": {
+    "fecha_detectado": "2026-12-08T00:54:52.512000+00:00",
+    "nivel": "🟢",
+    "titulo": "Sobretasa de renta en la Ley de Rescate Económico: qué se propone para 2027"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/tabla-de-retencion-en-la-fuente-2026/": {
     "fecha_detectado": "2026-11-23T22:59:06.525025+00:00",
