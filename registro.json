@@ -1844,6 +1844,11 @@
     "nivel": "🟠",
     "titulo": "Dian restablece servicios tecnológicos tras falla eléctrica"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/dian-revisa-si-subsidios-de-vivienda-vis-deben-declararse-como-ingresos": {
+    "fecha_detectado": "2026-12-08T07:55:50.280766+00:00",
+    "nivel": "🟠",
+    "titulo": "Dian revisa si subsidios de vivienda VIS deben declararse como ingresos gravados en renta"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/dian-toma-medidas-por-aumento-de-solicitudes-de-devolucion-de-iva-de-vehiculos": {
     "fecha_detectado": "2026-10-06T17:31:03.160676+00:00",
     "nivel": "🟠",
@@ -1863,6 +1868,11 @@
     "fecha_detectado": "2026-11-06T18:37:04.510849+00:00",
     "nivel": "🟢",
     "titulo": "Endurecen controles aduaneros contra la minería ilegal"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/especial-reforma-tributaria-de-abelardo-de-la-espriella-0": {
+    "fecha_detectado": "2026-12-08T07:55:50.280553+00:00",
+    "nivel": "🔴",
+    "titulo": "Especial Reforma Tributaria de Abelardo de la Espriella"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/esta-es-la-nueva-base-para-liquidar-iva-en-combustibles-importados": {
     "fecha_detectado": "2026-10-20T20:58:25.631902+00:00",
