@@ -239,6 +239,11 @@
     "nivel": "🟠",
     "titulo": "Certificación de hechos contables en propiedad horizontal — Concepto CTCP 216 de 2026."
   },
+  "accounter.co::https://accounter.co/normatividad/cesion-de-derechos-de-cobro-y-dacion-en-pago-entre-partes-relacionadas-se-contabilizan-segun-su-sustancia-economica-concepto-ctcp-2026-261": {
+    "fecha_detectado": "2026-12-11T11:49:56.192190+00:00",
+    "nivel": "🟠",
+    "titulo": "Cesión de derechos de cobro y dación en pago entre partes relacionadas se contabilizan según su sustancia económica — Concepto CTCP 2026-261"
+  },
   "accounter.co::https://accounter.co/normatividad/clasificacion-contable-del-leasing-segun-su-sustancia-y-su-traslado-en-escisiones-oficio-supersociedades-115-315539-de-2026": {
     "fecha_detectado": "2026-11-06T18:37:04.867180+00:00",
     "nivel": "🟢",
@@ -384,6 +389,11 @@
     "nivel": "🟠",
     "titulo": "En propiedad horizontal, el Revisor Fiscal no puede imponer que los soportes contables se consulten solo de forma presencial — Concepto CTCP 2026-257"
   },
+  "accounter.co::https://accounter.co/normatividad/en-una-union-temporal-la-propiedad-planta-y-equipo-se-deprecia-por-su-vida-util-y-no-por-el-plazo-del-contrato-concepto-ctcp-2026-263": {
+    "fecha_detectado": "2026-12-11T11:49:56.192237+00:00",
+    "nivel": "🟠",
+    "titulo": "En una unión temporal, la propiedad, planta y equipo se deprecia por su vida útil y no por el plazo del contrato — Concepto CTCP 2026-263"
+  },
   "accounter.co::https://accounter.co/normatividad/estados-financieros-base-para-la-transformacion-de-una-s-a-en-s-a-s-oficio-supersociedades-115-323554-de-2026": {
     "fecha_detectado": "2026-09-25T16:02:59.444208+00:00",
     "nivel": "🟢",
@@ -523,6 +533,11 @@
     "fecha_detectado": "2026-10-08T18:05:07.775781+00:00",
     "nivel": "🟠",
     "titulo": "La sanción cambiaria por no declarar dinero o títulos se calcula sobre el valor total de la operación — Concepto 16941 de 2026"
+  },
+  "accounter.co::https://accounter.co/normatividad/la-union-temporal-no-reconoce-gasto-ni-pasivo-por-impuesto-de-renta-que-corresponde-a-sus-integrantes-concepto-ctcp-2026-264": {
+    "fecha_detectado": "2026-12-11T11:49:56.192260+00:00",
+    "nivel": "🟠",
+    "titulo": "La unión temporal no reconoce gasto ni pasivo por impuesto de renta que corresponde a sus integrantes — Concepto CTCP 2026-264"
   },
   "accounter.co::https://accounter.co/normatividad/la-utilidad-en-la-enajenacion-voluntaria-de-predios-rurales-a-la-ant-solo-es-ingreso-no-constitutivo-de-renta-si-se-cumplen-los-arts-58-y-67-de-la-ley-388-de-1997-concepto-dian-17174-de-202": {
     "fecha_detectado": "2026-11-10T18:59:09.913814+00:00",
@@ -4669,6 +4684,11 @@
     "nivel": "🔴",
     "titulo": "Calendario tributario de Medellín 2026: qué vence en diciembre y qué viene en 2027"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/carf-reporte-de-criptoactivos/": {
+    "fecha_detectado": "2026-12-11T11:49:53.931743+00:00",
+    "nivel": "🟠",
+    "titulo": "CARF en Colombia: reporte de criptoactivos a la DIAN y plazo de 2027"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/cesantias-y-cuentas-afc/": {
     "fecha_detectado": "2026-10-05T19:51:26.412176+00:00",
     "nivel": "🟢",
@@ -4804,6 +4824,11 @@
     "nivel": "🟠",
     "titulo": "Información exógena 2026: Obligados, topes, formatos, novedades de la DIAN y presentación en 2027"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/ingresos-no-gravados-en-renta-de-personas-naturales/": {
+    "fecha_detectado": "2026-12-11T11:49:53.931692+00:00",
+    "nivel": "🟢",
+    "titulo": "Ingresos no constitutivos de renta de personas naturales: lista 2026"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/intereses-por-ajustes-en-anticipos-del-simple/": {
     "fecha_detectado": "2026-10-06T17:31:01.026791+00:00",
     "nivel": "🟠",
@@ -4848,6 +4873,11 @@
     "fecha_detectado": "2026-11-27T20:24:50.356225+00:00",
     "nivel": "🟢",
     "titulo": "¿Quién debe declarar renta por el año gravable 2026? Topes, casos y calendario"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/presuncion-de-ingresos-por-consignaciones/": {
+    "fecha_detectado": "2026-12-11T11:49:53.931727+00:00",
+    "nivel": "🟢",
+    "titulo": "Artículo 755-3 del Estatuto Tributario: presunción por consignaciones y fallo de 2026"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/principales-indicadores-tributarios/": {
     "fecha_detectado": "2026-12-03T21:53:06.789530+00:00",
