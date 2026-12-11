@@ -604,6 +604,16 @@
     "nivel": "🟠",
     "titulo": "Nuevos reportes de exógena: préstamos de dinero en el Formato 1026 y retenciones de GMF en el Formato 2624 — Resolución DIAN 000033 de 2026"
   },
+  "accounter.co::https://accounter.co/normatividad/ojo-al-corregir-el-art-43-de-la-ley-962-no-sirve-para-meter-en-la-renta-los-costos-olvidados-sentencia-30465-de-2026": {
+    "fecha_detectado": "2026-12-11T04:55:01.618379+00:00",
+    "nivel": "🟠",
+    "titulo": "Ojo al corregir: el art. 43 de la Ley 962 no sirve para meter en la renta los costos olvidados — Sentencia 30465 de 2026"
+  },
+  "accounter.co::https://accounter.co/normatividad/pagas-seguro-de-vida-o-plan-exequial-a-tus-empleados-es-deducible-en-renta-igual-que-la-mercancia-perdida-en-un-incendio-sentencia-28967-de-2026": {
+    "fecha_detectado": "2026-12-11T04:55:01.618344+00:00",
+    "nivel": "🟠",
+    "titulo": "¿Pagas seguro de vida o plan exequial a tus empleados? Es deducible en renta, igual que la mercancía perdida en un incendio — Sentencia 28967 de 2026"
+  },
   "accounter.co::https://accounter.co/normatividad/parentesco-dentro-del-equipo-de-revisoria-fiscal-concepto-ctcp-2026-225": {
     "fecha_detectado": "2026-09-19T20:25:56.024098+00:00",
     "nivel": "🟠",
@@ -718,6 +728,11 @@
     "fecha_detectado": "2026-10-30T17:21:59.462322+00:00",
     "nivel": "🟠",
     "titulo": "Separación del flete como obligación de desempeño en exportaciones bajo NIIF 15 e impuesto diferido bajo NIC 12 — Concepto CTCP 2026-186"
+  },
+  "accounter.co::https://accounter.co/normatividad/si-la-dian-no-notifica-bien-la-respuesta-al-recurso-dentro-del-ano-gana-el-contribuyente-por-silencio-positivo-sentencia-30744-de-2026": {
+    "fecha_detectado": "2026-12-11T04:55:01.618403+00:00",
+    "nivel": "🟠",
+    "titulo": "Si la DIAN no notifica bien la respuesta al recurso dentro del año, gana el contribuyente por silencio positivo — Sentencia 30744 de 2026"
   },
   "accounter.co::https://accounter.co/normatividad/suspension-disciplinaria-en-la-semana-y-pago-del-dominical-concepto-mintrabajo-13229-de-2026": {
     "fecha_detectado": "2026-10-16T15:41:10.020049+00:00",
@@ -1209,6 +1224,11 @@
     "nivel": "🟢",
     "titulo": "Corte abre incidente de impacto fiscal sobre fallo de reforma pensional"
   },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/corte-suprema-anula-condenas-contra-colpensiones-y-ordena-devolver-mesadas-por": {
+    "fecha_detectado": "2026-12-11T04:55:01.410392+00:00",
+    "nivel": "🟠",
+    "titulo": "Corte Suprema anula condenas contra Colpensiones y ordena devolver mesadas por ocultar multiafiliación"
+  },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/cuadro-clinico-complejo-no-desplaza-por-si-solo-acciones-laborales-ordinarias": {
     "fecha_detectado": "2026-10-10T16:29:28.329688+00:00",
     "nivel": "🟢",
@@ -1218,6 +1238,11 @@
     "fecha_detectado": "2026-12-10T01:52:37.483634+00:00",
     "nivel": "🟢",
     "titulo": "¿Cuál es la batalla que debería dar un abogado laboral?"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/cut-propone-aumento-del-16-para-el-salario-minimo-del-2027": {
+    "fecha_detectado": "2026-12-11T04:55:01.410353+00:00",
+    "nivel": "🟢",
+    "titulo": "CUT propone aumento del 16 % para el salario mínimo del 2027"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/de-la-restriccion-la-garantia-el-fuero-de-prepensionado-tras-la-sentencia-sl2600": {
     "fecha_detectado": "2026-10-30T17:21:56.729267+00:00",
@@ -1243,6 +1268,11 @@
     "fecha_detectado": "2026-11-12T19:15:46.589658+00:00",
     "nivel": "🟢",
     "titulo": "DTF pensional para bonos emitidos por traslados"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/el-caso-musiala-y-los-limites-de-la-discriminacion-por-razones-de-salud-en-el": {
+    "fecha_detectado": "2026-12-11T04:55:01.410370+00:00",
+    "nivel": "🟢",
+    "titulo": "El caso Musiala y los límites de la discriminación por razones de salud en el trabajo"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/el-derecho-laboral-frente-un-nuevo-mundo-del-trabajo-el-reto-de-formar": {
     "fecha_detectado": "2026-10-08T02:19:09.930731+00:00",
@@ -1313,6 +1343,11 @@
     "fecha_detectado": "2026-09-22T01:17:57.683744+00:00",
     "nivel": "🟢",
     "titulo": "Fijan criterios para resolver controversias donde hay dos reclamantes de sustitución pensional"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/gobierno-convocara-reuniones-bilaterales-para-acercar-posiciones-sobre-el-salario": {
+    "fecha_detectado": "2026-12-11T04:55:01.410337+00:00",
+    "nivel": "🟢",
+    "titulo": "Gobierno convocará a reuniones bilaterales para acercar posiciones sobre el salario mínimo"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/gobierno-elimina-limite-de-inversion-en-el-exterior-de-fondos-pensionales": {
     "fecha_detectado": "2026-10-08T02:19:09.930754+00:00",
@@ -1619,6 +1654,16 @@
     "nivel": "🔴",
     "titulo": "REFORMA TRIBUTARIA: Centro Democrático plantea menos impuestos y menor gasto"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/derecho-publico/analisis-el-dinero-y-la-dignidad-por-que-los-impuestos-son-un-asunto-de": {
+    "fecha_detectado": "2026-12-11T04:55:01.410237+00:00",
+    "nivel": "🟢",
+    "titulo": "ANÁLISIS: El dinero y la dignidad: ¿por qué los impuestos son un asunto de derechos humanos?"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/derecho-publico/ctcp-precisa-tratamiento-contable-para-la-redestinacion-de-reservas": {
+    "fecha_detectado": "2026-12-11T04:55:01.410261+00:00",
+    "nivel": "🟠",
+    "titulo": "CTCP precisa tratamiento contable para la redestinación de reservas ocasionales"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/derecho-publico/gobierno-revoca-decreto-973-de-2026-que-regulaba-mercados-de-carbono": {
     "fecha_detectado": "2026-10-10T16:29:28.329509+00:00",
     "nivel": "🟡",
@@ -1803,6 +1848,11 @@
     "fecha_detectado": "2026-12-03T14:00:29.974071+00:00",
     "nivel": "🟠",
     "titulo": "Dian aclara cómo aplicar exclusión del IVA en vehículos nuevos híbridos y eléctricos"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/dian-aclara-que-las-mascotas-deben-incluirse-en-el-patrimonio-bruto-de-sus": {
+    "fecha_detectado": "2026-12-11T04:55:01.410189+00:00",
+    "nivel": "🟠",
+    "titulo": "Dian aclara que las mascotas deben incluirse en el patrimonio bruto de sus propietarios"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/dian-adopta-medidas-cautelares-sobre-mercancias-avaluadas-en-108621-millones": {
     "fecha_detectado": "2026-11-10T22:37:58.736650+00:00",
@@ -2023,6 +2073,11 @@
     "fecha_detectado": "2026-09-21T17:18:25.555615+00:00",
     "nivel": "🟠",
     "titulo": "¿Negocios simulados? Así funciona la carga dinámica de la prueba ante la Dian"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/nombran-ponentes-de-la-reforma-tributaria-para-el-segundo-debate": {
+    "fecha_detectado": "2026-12-11T04:55:01.410211+00:00",
+    "nivel": "🔴",
+    "titulo": "Nombran a ponentes de la reforma tributaria para el segundo debate"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/novedades-sobre-niif-nuevas-reglas-para-los-contratos-de-electricidad-renovable": {
     "fecha_detectado": "2026-09-19T20:25:53.114109+00:00",
@@ -4309,6 +4364,11 @@
     "nivel": "🟢",
     "titulo": "Beneficios tributarios derivados del programa de siembra de árboles"
   },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/dian-ajustaria-el-reporte-de-informacion-sobre-ingresos-obtenidos-a-traves-de-plataformas-digitales/": {
+    "fecha_detectado": "2026-12-11T04:54:59.177493+00:00",
+    "nivel": "🟠",
+    "titulo": "DIAN ajustaría el reporte de información sobre ingresos obtenidos a través de plataformas digitales"
+  },
   "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/las-retenciones-asumidas-economicamente-no-pueden-deducirse-en-renta/": {
     "fecha_detectado": "2026-12-04T19:59:48.870358+00:00",
     "nivel": "🟢",
@@ -4323,6 +4383,11 @@
     "fecha_detectado": "2026-12-10T01:52:35.861476+00:00",
     "nivel": "🟠",
     "titulo": "Reporte de información sobre criptoactivos sería modificado por la DIAN"
+  },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/tratamiento-tributario-de-la-adquisicion-de-inmuebles-con-recursos-del-conyuge/": {
+    "fecha_detectado": "2026-12-11T04:54:59.177463+00:00",
+    "nivel": "🟢",
+    "titulo": "Tratamiento tributario de la adquisición de inmuebles con recursos del cónyuge"
   },
   "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/informacion-para-empresas/2026/09/concejo-de-bogota-aprobo-reforma-tributaria-que-recaudara-108-billones/": {
     "fecha_detectado": "2026-09-30T17:07:20.060196+00:00",
@@ -4629,6 +4694,11 @@
     "nivel": "🟢",
     "titulo": "Conciliación de cuentas contables: Guía de 20 partidas, ejemplos y checklist para el cierre 2026"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/correccion-en-la-declaracion-de-renta/": {
+    "fecha_detectado": "2026-12-11T04:54:57.329246+00:00",
+    "nivel": "🟢",
+    "titulo": "Corrección en la declaración de renta: plazos, sanción y pasos en 2026"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/corte-contable/": {
     "fecha_detectado": "2026-09-22T15:51:40.780037+00:00",
     "nivel": "🟢",
@@ -4689,6 +4759,11 @@
     "nivel": "🟠",
     "titulo": "¿Las estampillas son deducibles en renta para personas naturales? Esto aclaró la DIAN"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/exclusion-del-regimen-simple/": {
+    "fecha_detectado": "2026-12-11T04:54:57.329304+00:00",
+    "nivel": "🟠",
+    "titulo": "Exclusión del Régimen Simple: por qué no es automática y cómo opera la exclusión de oficio de la DIAN"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/factura-electronica-en-exportaciones/": {
     "fecha_detectado": "2026-10-29T17:42:12.066775+00:00",
     "nivel": "🟠",
@@ -4713,6 +4788,11 @@
     "fecha_detectado": "2026-12-08T00:54:52.512027+00:00",
     "nivel": "🟢",
     "titulo": "Impuesto al patrimonio 2026: ¿Cuáles son los obligados, las tarifas y plazos aplicables?"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/impuesto-vehicular/": {
+    "fecha_detectado": "2026-12-11T04:54:57.329285+00:00",
+    "nivel": "🟢",
+    "titulo": "Impuesto vehicular 2027 en Colombia: base gravable, tarifas y registro contable"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/indices-de-coherencia-tributaria-personas-juridicas/": {
     "fecha_detectado": "2026-09-19T20:25:50.411294+00:00",
