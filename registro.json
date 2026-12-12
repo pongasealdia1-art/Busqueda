@@ -1179,6 +1179,11 @@
     "nivel": "🟢",
     "titulo": "ANÁLISIS: La inspección laboral y el riesgo de cumplir solo en el papel"
   },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/analisis-la-otra-mitad-de-la-cancha-la-deuda-del-futbol-colombiano-con-las": {
+    "fecha_detectado": "2026-12-12T04:40:58.558473+00:00",
+    "nivel": "🟢",
+    "titulo": "ANÁLISIS: La otra mitad de la cancha: la deuda del fútbol colombiano con las condiciones laborales de las mujeres"
+  },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/analisis-la-salud-mental-como-dimension-de-la-estabilidad-laboral-reforzada-nuevos": {
     "fecha_detectado": "2026-10-26T17:47:01.489926+00:00",
     "nivel": "🟢",
@@ -1244,6 +1249,11 @@
     "nivel": "🟠",
     "titulo": "Corte Suprema anula condenas contra Colpensiones y ordena devolver mesadas por ocultar multiafiliación"
   },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/corte-suprema-no-desconocio-precedente-al-exonerar-clinica-de-sanciones-por-falta": {
+    "fecha_detectado": "2026-12-12T04:40:58.558514+00:00",
+    "nivel": "🟠",
+    "titulo": "Corte Suprema no desconoció precedente al exonerar a clínica de sanciones por falta de pago de prestaciones"
+  },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/cuadro-clinico-complejo-no-desplaza-por-si-solo-acciones-laborales-ordinarias": {
     "fecha_detectado": "2026-10-10T16:29:28.329688+00:00",
     "nivel": "🟢",
@@ -1308,6 +1318,16 @@
     "fecha_detectado": "2026-10-03T01:29:58.814575+00:00",
     "nivel": "🟢",
     "titulo": "El salario mínimo no es el único responsable de la crisis de Colpensiones"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/empleador-debe-probar-que-pago-habitual-no-busca-retribuir-servicio-para-que-no": {
+    "fecha_detectado": "2026-12-12T04:40:58.558447+00:00",
+    "nivel": "🟢",
+    "titulo": "Empleador debe probar que pago habitual no busca retribuir servicio para que no sea considerado salario"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/empleadores-deben-gestionar-directamente-ante-las-eps-el-tramite-de-transcripcion": {
+    "fecha_detectado": "2026-12-12T04:40:58.558423+00:00",
+    "nivel": "🟢",
+    "titulo": "Empleadores deben gestionar directamente ante las EPS el trámite de transcripción de incapacidades"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/esta-calculadora-laboral-le-permitira-consultar-salarios-horas-extra-recargos-y": {
     "fecha_detectado": "2026-11-23T22:59:12.153523+00:00",
@@ -1378,6 +1398,11 @@
     "fecha_detectado": "2026-10-21T16:13:13.889960+00:00",
     "nivel": "🟡",
     "titulo": "Gobierno propone modificar decreto sobre pago de seguridad social para trabajadores de plataformas"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/gremios-empresariales-plantean-salario-minimo-de-1869441": {
+    "fecha_detectado": "2026-12-12T04:40:58.558491+00:00",
+    "nivel": "🟢",
+    "titulo": "Gremios empresariales plantean salario mínimo de $ 1.869.441"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/ilegal-despido-de-trabajador-con-epilepsia-cuyo-contrato-finalizo-bajo-la-fachada": {
     "fecha_detectado": "2026-10-30T21:45:39.917486+00:00",
@@ -1969,6 +1994,11 @@
     "nivel": "🟢",
     "titulo": "Endurecen controles aduaneros contra la minería ilegal"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/especial-reforma-tributaria-de-abelardo-de-la-espriella": {
+    "fecha_detectado": "2026-12-12T04:40:58.558348+00:00",
+    "nivel": "🔴",
+    "titulo": "Especial Reforma Tributaria de Abelardo de la Espriella"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/especial-reforma-tributaria-de-abelardo-de-la-espriella-0": {
     "fecha_detectado": "2026-12-08T07:55:50.280553+00:00",
     "nivel": "🔴",
@@ -2023,6 +2053,11 @@
     "fecha_detectado": "2026-10-19T21:49:09.591653+00:00",
     "nivel": "🟢",
     "titulo": "Extienden a personas naturales deducción en renta por becas y créditos para educación de trabajadores"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/extra-asi-quedo-la-reforma-tributaria-aprobada-por-las-comisiones-economicas": {
+    "fecha_detectado": "2026-12-12T04:40:58.558277+00:00",
+    "nivel": "🔴",
+    "titulo": "EXTRA: Así quedó la reforma tributaria aprobada por las comisiones económicas"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/fallo-que-declaro-inexequible-tipificacion-de-incumplimientos-laborales-como": {
     "fecha_detectado": "2026-09-19T20:25:53.113893+00:00",
@@ -4383,6 +4418,11 @@
     "fecha_detectado": "2026-12-11T04:54:59.177493+00:00",
     "nivel": "🟠",
     "titulo": "DIAN ajustaría el reporte de información sobre ingresos obtenidos a través de plataformas digitales"
+  },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/dian-senalo-que-soportes-requieren-los-participes-de-contratos-de-colaboracion-para-declarar-renta-2/": {
+    "fecha_detectado": "2026-12-12T04:40:57.770069+00:00",
+    "nivel": "🟠",
+    "titulo": "DIAN señaló qué soportes requieren los partícipes de contratos de colaboración para declarar renta"
   },
   "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/las-retenciones-asumidas-economicamente-no-pueden-deducirse-en-renta/": {
     "fecha_detectado": "2026-12-04T19:59:48.870358+00:00",
