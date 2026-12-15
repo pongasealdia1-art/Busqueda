@@ -494,6 +494,11 @@
     "nivel": "🟠",
     "titulo": "La deducción de 72 UVT por dependiente no se reconoce proporcionalmente dentro del año gravable — Concepto DIAN 17001 de 2026"
   },
+  "accounter.co::https://accounter.co/normatividad/la-deduccion-del-200-por-emplear-mujeres-victimas-de-violencia-esta-sujeta-al-limite-del-3-del-art-259-1-del-et-concepto-dian-19059-de-2026": {
+    "fecha_detectado": "2026-12-15T09:01:53.962952+00:00",
+    "nivel": "🟠",
+    "titulo": "La deducción del 200% por emplear mujeres víctimas de violencia está sujeta al límite del 3% del art. 259-1 del ET — Concepto DIAN 19059 de 2026"
+  },
   "accounter.co::https://accounter.co/normatividad/la-depreciacion-no-integra-el-presupuesto-de-la-propiedad-horizontal-concepto-ctcp-2026-0195": {
     "fecha_detectado": "2026-10-05T19:51:31.547297+00:00",
     "nivel": "🟠",
@@ -553,6 +558,11 @@
     "fecha_detectado": "2026-10-16T15:41:10.019984+00:00",
     "nivel": "🟠",
     "titulo": "Las horas del festivo no deben reponerse al distribuir la jornada reducida de la Ley 2101 de 2021 — Concepto MinTrabajo 33382 de 2026"
+  },
+  "accounter.co::https://accounter.co/normatividad/las-indemnizaciones-a-victimas-de-graves-violaciones-a-los-derechos-humanos-no-pagan-renta-ni-ganancia-ocasional-ni-tienen-retencion-oficio-dian-18995-de-2026": {
+    "fecha_detectado": "2026-12-15T09:01:53.962998+00:00",
+    "nivel": "🟠",
+    "titulo": "Las indemnizaciones a víctimas de graves violaciones a los derechos humanos no pagan renta ni ganancia ocasional ni tienen retención — Oficio DIAN 18995 de 2026"
   },
   "accounter.co::https://accounter.co/normatividad/las-utilidades-transferidas-por-una-sucursal-colombiana-a-su-casa-matriz-en-peru-estan-gravadas-en-colombia-concepto-dian-16345-de-2026": {
     "fecha_detectado": "2026-10-09T17:38:37.321647+00:00",
@@ -688,6 +698,11 @@
     "fecha_detectado": "2026-09-19T20:25:56.024130+00:00",
     "nivel": "🟠",
     "titulo": "Reconocimiento y corrección de pasivos en propiedad horizontal. Concepto CTCP 2026-204"
+  },
+  "accounter.co::https://accounter.co/normatividad/recursos-que-un-conyuge-da-al-otro-para-comprar-un-inmueble-el-titular-declara-todo-el-bien-y-quien-aporto-solo-un-credito-si-debe-reembolsarse-oficio-dian-19000-de-2026": {
+    "fecha_detectado": "2026-12-15T09:01:53.963034+00:00",
+    "nivel": "🟠",
+    "titulo": "Recursos que un cónyuge da al otro para comprar un inmueble: el titular declara todo el bien y quien aportó solo un crédito, si debe reembolsarse — Oficio DIAN 19000 de 2026"
   },
   "accounter.co::https://accounter.co/normatividad/reduccion-de-jornada-y-permisos-remunerados-son-figuras-juridicas-distintas-concepto-mintrabajo-23788-de-2026": {
     "fecha_detectado": "2026-11-05T19:10:15.114120+00:00",
@@ -1854,6 +1869,11 @@
     "nivel": "🔴",
     "titulo": "Conservadores plantean alternativas a reforma tributaria"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/contaduria-modifica-reglas-contables-para-registrar-demandas-y-conciliaciones": {
+    "fecha_detectado": "2026-12-15T09:01:53.769100+00:00",
+    "nivel": "🟢",
+    "titulo": "Contaduría modifica reglas contables para registrar demandas y conciliaciones en entidades públicas"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/cuidado-con-las-estafas-por-falsas-inconsistencias-y-saldos-favor-en-la": {
     "fecha_detectado": "2026-12-01T00:32:21.389706+00:00",
     "nivel": "🟢",
@@ -2149,6 +2169,11 @@
     "nivel": "🟢",
     "titulo": "Pasivos reportados en declaraciones de impuestos deben respaldarse en documentos válidos y adecuados"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/piden-restablecer-exencion-permanente-de-iva-para-renovar-vehiculos-de": {
+    "fecha_detectado": "2026-12-15T09:01:53.769072+00:00",
+    "nivel": "🟢",
+    "titulo": "Piden restablecer exención permanente de IVA para renovar vehículos de transporte público"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/podcast-revista-impuestos-economia-de-opcion-planeacion-fiscal-o-abuso-en": {
     "fecha_detectado": "2026-09-19T20:25:53.113961+00:00",
     "nivel": "🟢",
@@ -2183,6 +2208,11 @@
     "fecha_detectado": "2026-09-19T20:25:53.113978+00:00",
     "nivel": "🟢",
     "titulo": "Podcast Revista Impuestos: Tributación de los activos intangibles"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/ponencia-alternativa-de-la-reforma-tributaria-propone-eliminar-23-articulos": {
+    "fecha_detectado": "2026-12-15T09:01:53.769033+00:00",
+    "nivel": "🔴",
+    "titulo": "Ponencia alternativa de la reforma tributaria propone eliminar 23 artículos"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/ponencia-de-reforma-tributaria-tiene-46-articulos-nuevos": {
     "fecha_detectado": "2026-12-03T14:00:29.973905+00:00",
@@ -4429,6 +4459,11 @@
     "nivel": "🟠",
     "titulo": "DIAN señaló qué soportes requieren los partícipes de contratos de colaboración para declarar renta"
   },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/estos-serian-los-plazos-para-presentar-impuestos-de-bogota-en-2027-2/": {
+    "fecha_detectado": "2026-12-15T09:01:53.293756+00:00",
+    "nivel": "🟢",
+    "titulo": "Estos serían los plazos para presentar impuestos de Bogotá en 2027"
+  },
   "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/las-retenciones-asumidas-economicamente-no-pueden-deducirse-en-renta/": {
     "fecha_detectado": "2026-12-04T19:59:48.870358+00:00",
     "nivel": "🟢",
@@ -4579,10 +4614,20 @@
     "nivel": "🟢",
     "titulo": "Tope de activos para tener revisor fiscal en sociedades en liquidación"
   },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/informacion-para-empresas/2026/12/enfermedades-laborales-incluyen-sus-secuelas-psicologicas-2/": {
+    "fecha_detectado": "2026-12-15T09:01:53.293725+00:00",
+    "nivel": "🟢",
+    "titulo": "Enfermedades laborales incluyen sus secuelas psicológicas"
+  },
   "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/informacion-para-empresas/2026/12/plazos-y-las-condiciones-para-conservar-la-documentacion-del-sarlaft/": {
     "fecha_detectado": "2026-12-04T19:59:48.870321+00:00",
     "nivel": "🟢",
     "titulo": "Plazos y las condiciones para conservar la documentación del SARLAFT"
+  },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/informacion-para-empresas/2026/12/trabajadores-proponen-aumentar-el-salario-minimo-de-2027-en-un-16-y-empresarios-en-un-677-2/": {
+    "fecha_detectado": "2026-12-15T09:01:53.293782+00:00",
+    "nivel": "🟢",
+    "titulo": "Trabajadores proponen aumentar el salario mínimo de 2027 en un 16 % y empresarios en un 6,77 %"
   },
   "nexiamya.com.co::https://nexiamya.com.co/liquidacion-de-impuestos": {
     "fecha_detectado": "2026-09-19T20:25:55.897045+00:00",
@@ -4709,6 +4754,11 @@
     "nivel": "🔴",
     "titulo": "Calendario tributario 2027 en Colombia: Fechas de vencimiento DIAN por NIT"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/calendario-tributario-bogota-2027/": {
+    "fecha_detectado": "2026-12-15T09:01:51.776909+00:00",
+    "nivel": "🔴",
+    "titulo": "Calendario tributario Bogotá 2027: ¿Qué plazos propone la Secretaría de Hacienda?"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/calendario-tributario-de-barranquilla/": {
     "fecha_detectado": "2026-12-03T14:00:27.462196+00:00",
     "nivel": "🔴",
@@ -4733,6 +4783,11 @@
     "fecha_detectado": "2026-12-11T11:49:53.931743+00:00",
     "nivel": "🟠",
     "titulo": "CARF en Colombia: reporte de criptoactivos a la DIAN y plazo de 2027"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/certificacion-del-gestor-en-contratos-de-colaboracion/": {
+    "fecha_detectado": "2026-12-15T09:01:51.776893+00:00",
+    "nivel": "🟢",
+    "titulo": "Certificación del gestor en contratos de colaboración: ¿Basta para sustentar la renta?"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/cesantias-y-cuentas-afc/": {
     "fecha_detectado": "2026-10-05T19:51:26.412176+00:00",
@@ -4844,6 +4899,11 @@
     "nivel": "🟢",
     "titulo": "Ganancias ocasionales en la declaración de renta AG 2025: tarifas, exenciones y topes"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/grandes-contribuyentes-2027-2028/": {
+    "fecha_detectado": "2026-12-15T09:01:51.776935+00:00",
+    "nivel": "🟠",
+    "titulo": "Grandes contribuyentes 2027 y 2028: Proyecto DIAN y consulta por NIT"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/impuesto-al-patrimonio-de-la-propiedad-horizontal/": {
     "fecha_detectado": "2026-10-13T18:35:50.677178+00:00",
     "nivel": "🟠",
@@ -4873,6 +4933,11 @@
     "fecha_detectado": "2026-12-11T11:49:53.931692+00:00",
     "nivel": "🟢",
     "titulo": "Ingresos no constitutivos de renta de personas naturales: lista 2026"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/inmueble-con-recursos-del-conyuge/": {
+    "fecha_detectado": "2026-12-15T09:01:51.776852+00:00",
+    "nivel": "🟢",
+    "titulo": "Inmueble con recursos del cónyuge: ¿Genera renta o ganancia ocasional?"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/intereses-por-ajustes-en-anticipos-del-simple/": {
     "fecha_detectado": "2026-10-06T17:31:01.026791+00:00",
@@ -5018,6 +5083,11 @@
     "fecha_detectado": "2026-10-05T19:51:26.412242+00:00",
     "nivel": "🟢",
     "titulo": "Salario mínimo 2027 en Colombia: Proceso de concertación y cómo preparar la nómina"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/sancion-declaracion-de-renta/": {
+    "fecha_detectado": "2026-12-15T09:01:51.776951+00:00",
+    "nivel": "🟢",
+    "titulo": "Multa por no declarar renta y otras sanciones: casos 2026"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/sancion-minima-dian/": {
     "fecha_detectado": "2026-11-24T21:38:37.374749+00:00",
