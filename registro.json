@@ -294,6 +294,11 @@
     "nivel": "🟠",
     "titulo": "Cumplimiento del objeto no es causal para terminar un contrato a término indefinido — Concepto MinTrabajo 23783 de 2026"
   },
+  "accounter.co::https://accounter.co/normatividad/deduccion-de-costos-y-gastos-de-rentas-de-trabajo-no-laborales-y-arrendamiento-operativo-de-vehiculos-sujetos-al-art-107-del-et-concepto-dian-19350-de-2026": {
+    "fecha_detectado": "2026-12-15T13:32:20.618749+00:00",
+    "nivel": "🟠",
+    "titulo": "Deducción de costos y gastos de rentas de trabajo no laborales y arrendamiento operativo de vehículos sujetos al Art. 107 del ET — Concepto DIAN 19350 de 2026"
+  },
   "accounter.co::https://accounter.co/normatividad/deduccion-por-inversiones-en-energias-no-convencionales-y-requisito-de-certificacion-oficio-dian-15297-de-2026": {
     "fecha_detectado": "2026-09-29T17:09:29.625403+00:00",
     "nivel": "🟠",
@@ -764,6 +769,11 @@
     "nivel": "🟠",
     "titulo": "Si la DIAN no notifica bien la respuesta al recurso dentro del año, gana el contribuyente por silencio positivo — Sentencia 30744 de 2026"
   },
+  "accounter.co::https://accounter.co/normatividad/sin-interponer-el-recurso-de-reconsideracion-no-se-puede-demandar-el-acto-de-la-dian-falta-el-requisito-de-procedibilidad-sentencia-30383-de-2026": {
+    "fecha_detectado": "2026-12-15T13:32:20.618718+00:00",
+    "nivel": "🟠",
+    "titulo": "Sin interponer el recurso de reconsideración, no se puede demandar el acto de la DIAN: falta el requisito de procedibilidad — Sentencia 30383 de 2026"
+  },
   "accounter.co::https://accounter.co/normatividad/suspension-disciplinaria-en-la-semana-y-pago-del-dominical-concepto-mintrabajo-13229-de-2026": {
     "fecha_detectado": "2026-10-16T15:41:10.020049+00:00",
     "nivel": "🟠",
@@ -958,6 +968,11 @@
     "fecha_detectado": "2026-10-28T17:32:04.244485+00:00",
     "nivel": "🟠",
     "titulo": "DIAN invita a cerca de 200.000 contribuyentes en mora a ponerse al día con beneficios del Decreto 14"
+  },
+  "accounter.co::https://accounter.co/noticias/actualidad/dian-los-regalos-se-abren-los-beneficios-quedan-pida-su-factura-electronica-en-sus-compras-de-fin-de-ano": {
+    "fecha_detectado": "2026-12-15T13:32:20.618765+00:00",
+    "nivel": "🟠",
+    "titulo": "DIAN - Los regalos se abren, ¡los beneficios quedan!: pida su factura electrónica en sus compras de fin de año"
   },
   "accounter.co::https://accounter.co/noticias/actualidad/dian-programese-cuatro-martes-de-capacitacion-para-entender-el-sistema-de-factura-electronica": {
     "fecha_detectado": "2026-10-09T17:38:37.321661+00:00",
@@ -1258,6 +1273,11 @@
     "fecha_detectado": "2026-11-19T19:41:30.173259+00:00",
     "nivel": "🟠",
     "titulo": "Consejo de Estado mantiene orden de trasladar a Colpensiones a 347 aviadores afiliados a Caxdac"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/conyuge-separado-de-hecho-no-debe-probar-lazos-afectivos-para-acceder-pension-de": {
+    "fecha_detectado": "2026-12-15T13:32:20.437596+00:00",
+    "nivel": "🟢",
+    "titulo": "Cónyuge separado de hecho no debe probar lazos afectivos para acceder a pensión de sobrevivientes"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/corte-abre-incidente-de-impacto-fiscal-sobre-fallo-de-reforma-pensional": {
     "fecha_detectado": "2026-10-16T15:41:06.660836+00:00",
@@ -4249,6 +4269,26 @@
     "nivel": "🟢",
     "titulo": "OCDE reveló que el 49 % de las administraciones tributarias utilizan IA"
   },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/estandares-internacionales/2026/12/colombia-registro-el-segundo-menor-recaudo-tributario-de-la-ocde-2/": {
+    "fecha_detectado": "2026-12-15T13:32:20.032877+00:00",
+    "nivel": "🟢",
+    "titulo": "Colombia registró el segundo menor recaudo tributario de la OCDE"
+  },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/estandares-internacionales/2026/12/colombia-registro-el-segundo-menor-recaudo-tributario-de-la-ocde/": {
+    "fecha_detectado": "2026-12-15T13:32:20.032952+00:00",
+    "nivel": "🟢",
+    "titulo": "Colombia registró el segundo menor recaudo tributario de la OCDE"
+  },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/estandares-internacionales/2026/12/se-modificaria-la-niif-18-para-clasificar-los-impuestos-sustitutivos-del-impuesto-sobre-la-renta-2/": {
+    "fecha_detectado": "2026-12-15T13:32:20.032925+00:00",
+    "nivel": "🟢",
+    "titulo": "Se modificaría la NIIF 18 para clasificar los impuestos sustitutivos del impuesto sobre la renta"
+  },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/estandares-internacionales/2026/12/se-modificaria-la-niif-18-para-clasificar-los-impuestos-sustitutivos-del-impuesto-sobre-la-renta/": {
+    "fecha_detectado": "2026-12-15T13:32:20.032938+00:00",
+    "nivel": "🟢",
+    "titulo": "Se modificaría la NIIF 18 para clasificar los impuestos sustitutivos del impuesto sobre la renta"
+  },
   "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/09/concejo-de-bogota-inicio-segundo-debate-del-proyecto-de-reforma-tributaria-distrital/": {
     "fecha_detectado": "2026-09-21T17:18:25.151731+00:00",
     "nivel": "🔴",
@@ -4919,6 +4959,11 @@
     "nivel": "🟢",
     "titulo": "Impuesto vehicular 2027 en Colombia: base gravable, tarifas y registro contable"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/impuestos-saludables-en-colombia-asi-funcionan/": {
+    "fecha_detectado": "2026-12-15T13:32:18.502202+00:00",
+    "nivel": "🟢",
+    "titulo": "Impuestos saludables en Colombia: Tarifas 2026 y 2027 del IBUA y el ICUI"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/indices-de-coherencia-tributaria-personas-juridicas/": {
     "fecha_detectado": "2026-09-19T20:25:50.411294+00:00",
     "nivel": "🟢",
@@ -4993,6 +5038,11 @@
     "fecha_detectado": "2026-12-03T21:53:06.789530+00:00",
     "nivel": "🟢",
     "titulo": "Principales indicadores tributarios 2027 en Colombia: UVT, topes, sanciones y retenciones"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/procedimiento-2-de-retencion-en-la-fuente/": {
+    "fecha_detectado": "2026-12-15T13:32:18.502236+00:00",
+    "nivel": "🟢",
+    "titulo": "Procedimiento 2 de retención en la fuente: Cálculo de diciembre de 2026 para 2027"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/productos-excluidos-de-iva/": {
     "fecha_detectado": "2026-11-26T20:38:53.281270+00:00",
