@@ -1344,6 +1344,11 @@
     "nivel": "🟢",
     "titulo": "El caso Musiala y los límites de la discriminación por razones de salud en el trabajo"
   },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/el-decreto-que-sigue-en-pie": {
+    "fecha_detectado": "2026-12-16T05:20:03.653460+00:00",
+    "nivel": "🟡",
+    "titulo": "El decreto que sigue en pie"
+  },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/el-derecho-laboral-frente-un-nuevo-mundo-del-trabajo-el-reto-de-formar": {
     "fecha_detectado": "2026-10-08T02:19:09.930731+00:00",
     "nivel": "🟢",
@@ -1404,6 +1409,11 @@
     "nivel": "🟢",
     "titulo": "Este es el plan de Mintrabajo para combatir la corrupción en las inspecciones laborales"
   },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/estos-seran-los-valores-del-salario-minimo-2027-por-dias-y-por-horas": {
+    "fecha_detectado": "2026-12-16T05:20:03.653413+00:00",
+    "nivel": "🟢",
+    "titulo": "Estos serán los valores del salario mínimo 2027 por días y por horas"
+  },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/exequible-redencion-de-la-pena-por-trabajo-establecida-en-la-reforma-laboral": {
     "fecha_detectado": "2026-10-06T17:31:03.160803+00:00",
     "nivel": "🟢",
@@ -1413,6 +1423,11 @@
     "fecha_detectado": "2026-09-24T20:53:21.201753+00:00",
     "nivel": "🟢",
     "titulo": "Expresión permitía al empleador indagar sobre rasgos identitarios bajo pretexto de relevancia laboral"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/extra-acordado-incremento-del-salario-minimo-en-1001": {
+    "fecha_detectado": "2026-12-16T05:20:03.653427+00:00",
+    "nivel": "🟢",
+    "titulo": "EXTRA: Acordado incremento del salario mínimo en 10,01 %"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/fecha-de-estructuracion-que-fija-dictamen-de-perdida-de-capacidad-laboral-no-es": {
     "fecha_detectado": "2026-11-17T20:09:27.985897+00:00",
@@ -1453,6 +1468,11 @@
     "fecha_detectado": "2026-10-30T21:45:39.917486+00:00",
     "nivel": "🟢",
     "titulo": "Ilegal despido de trabajador con epilepsia cuyo contrato finalizó bajo la fachada de reorganización interna"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/improcedente-solicitud-de-colpensiones-de-aplazar-hasta-abril-del-2028-entrada-en": {
+    "fecha_detectado": "2026-12-16T05:20:03.653450+00:00",
+    "nivel": "🟢",
+    "titulo": "Improcedente solicitud de Colpensiones de aplazar hasta abril del 2028 entrada en vigencia de la reforma pensional"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/ineficacia-de-traslado-de-un-regimen-pensional-otro-no-procede-cuando-quien": {
     "fecha_detectado": "2026-09-23T20:47:38.519061+00:00",
@@ -2004,6 +2024,11 @@
     "nivel": "🟠",
     "titulo": "Dian propone fijar en $ 55.673 el valor de la UVT para el 2027"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/dian-propone-incrementar-impuesto-bebidas-ultraprocesadas-azucaradas-para-2027": {
+    "fecha_detectado": "2026-12-16T05:20:03.653338+00:00",
+    "nivel": "🟠",
+    "titulo": "Dian propone incrementar impuesto a bebidas ultraprocesadas azucaradas para 2027"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/dian-prorroga-suspension-de-terminos-en-pereira": {
     "fecha_detectado": "2026-09-22T20:37:07.279443+00:00",
     "nivel": "🟠",
@@ -2038,6 +2063,11 @@
     "fecha_detectado": "2026-09-19T20:25:53.114153+00:00",
     "nivel": "🟢",
     "titulo": "El impuesto de alumbrado público y los estratos residenciales en Bogotá"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/en-vivo-siga-la-votacion-de-la-reforma-tributaria-en-las-plenarias-del-congreso": {
+    "fecha_detectado": "2026-12-16T05:20:03.653160+00:00",
+    "nivel": "🔴",
+    "titulo": "EN VIVO: Siga la votación de la reforma tributaria en las plenarias del Congreso"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/endurecen-controles-aduaneros-contra-la-mineria-ilegal": {
     "fecha_detectado": "2026-11-06T18:37:04.510849+00:00",
@@ -2553,6 +2583,11 @@
     "fecha_detectado": "2026-11-14T17:25:31.253565+00:00",
     "nivel": "🟢",
     "titulo": "Arrendamiento operativo: qué es, tratamiento tributario y contabilización"
+  },
+  "gerencie.com::https://www.gerencie.com/asi-se-deben-soportar-costos-y-deducciones-en-el-impuesto-a-la-renta.html": {
+    "fecha_detectado": "2026-12-16T05:20:04.392262+00:00",
+    "nivel": "🟢",
+    "titulo": "Cómo soportar costos y deducciones en el impuesto de renta"
   },
   "gerencie.com::https://www.gerencie.com/asociar-el-contador-publico-o-revisor-fiscal-al-rut-del-contribuyente.html": {
     "fecha_detectado": "2026-09-23T20:47:41.201991+00:00",
@@ -3418,6 +3453,11 @@
     "fecha_detectado": "2026-10-02T21:32:22.630358+00:00",
     "nivel": "🟢",
     "titulo": "Impuestos directos e impuestos indirectos"
+  },
+  "gerencie.com::https://www.gerencie.com/impuestos-en-la-cesion-del-cesion-de-derechos-herenciales.html": {
+    "fecha_detectado": "2026-12-16T05:20:04.392243+00:00",
+    "nivel": "🟢",
+    "titulo": "Cesión de derechos herenciales: impuestos y cómo se declara"
   },
   "gerencie.com::https://www.gerencie.com/impuestos-en-las-incapacidades-laborales.html": {
     "fecha_detectado": "2026-10-04T02:12:09.587680+00:00",
