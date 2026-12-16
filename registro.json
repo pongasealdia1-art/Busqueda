@@ -944,6 +944,11 @@
     "nivel": "🟠",
     "titulo": "DIAN aclara cómo se incorpora la responsabilidad 04 en el RUT de las entidades sin ánimo de lucro"
   },
+  "accounter.co::https://accounter.co/noticias/actualidad/dian-aclara-como-se-incorpora-la-responsabilidad-04-en-el-rut-de-las-entidades-sin-animo-de-lucro-2": {
+    "fecha_detectado": "2026-12-16T23:37:39.157824+00:00",
+    "nivel": "🟠",
+    "titulo": "DIAN aclara cómo se incorpora la responsabilidad 04 en el RUT de las entidades sin ánimo de lucro"
+  },
   "accounter.co::https://accounter.co/noticias/actualidad/dian-aclara-que-el-rut-no-es-un-requisito-general-para-acceder-a-productos-y-servicios-financieros": {
     "fecha_detectado": "2026-11-19T19:41:30.445345+00:00",
     "nivel": "🟠",
@@ -1928,6 +1933,11 @@
     "fecha_detectado": "2026-11-23T22:59:12.153450+00:00",
     "nivel": "🟢",
     "titulo": "Bogotá presenta su nuevo Estatuto Tributario en el marco de los 100 años de la Secretaría de Hacienda"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/camara-aprueba-los-primeros-articulos-de-la-reforma-tributaria": {
+    "fecha_detectado": "2026-12-16T23:37:38.939813+00:00",
+    "nivel": "🔴",
+    "titulo": "Cámara aprueba los primeros artículos de la reforma tributaria"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/cobertura-del-contrato-de-seguro-no-se-extiende-riesgos-cuyas-sanciones-el": {
     "fecha_detectado": "2026-10-28T21:58:26.982883+00:00",
@@ -4314,10 +4324,20 @@
     "nivel": "🟢",
     "titulo": "Simplificación del sistema tributario de Colombia: una reforma que tenemos pendiente"
   },
+  "incp.org.co::https://incp.org.co/publicaciones/2026/12/disposiciones-de-la-niif-18-a-tener-en-cuenta-para-su-aplicacion-en-colombia/": {
+    "fecha_detectado": "2026-12-16T23:37:36.395233+00:00",
+    "nivel": "🟢",
+    "titulo": "Disposiciones de la NIIF 18 a tener en cuenta para su aplicación en Colombia"
+  },
   "incp.org.co::https://incp.org.co/publicaciones/2026/12/nuevo-plazo-para-comentar-la-propuesta-de-incorporacion-de-las-niif-s/": {
     "fecha_detectado": "2026-12-08T00:54:54.126083+00:00",
     "nivel": "🟢",
     "titulo": "Nuevo plazo para comentar la propuesta de incorporación de las NIIF S"
+  },
+  "incp.org.co::https://incp.org.co/publicaciones/2026/12/revisiones-indispensables-para-el-cierre-contable-y-fiscal-de-2026/": {
+    "fecha_detectado": "2026-12-16T23:37:36.395268+00:00",
+    "nivel": "🟢",
+    "titulo": "Revisiones indispensables para el cierre contable y fiscal de 2026"
   },
   "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/estandares-internacionales/2026/09/ocde-reformas-tributarias-de-2025-reflejan-un-giro-hacia-el-fortalecimiento-del-recaudo-y-los-incentivos-a-la-inversion/": {
     "fecha_detectado": "2026-09-19T20:25:52.386151+00:00",
@@ -4588,6 +4608,11 @@
     "fecha_detectado": "2026-12-11T04:54:59.177493+00:00",
     "nivel": "🟠",
     "titulo": "DIAN ajustaría el reporte de información sobre ingresos obtenidos a través de plataformas digitales"
+  },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/dian-propone-calificar-a-2-792-grandes-contribuyentes-para-las-vigencias-fiscales-2027-y-2028/": {
+    "fecha_detectado": "2026-12-16T23:37:36.395289+00:00",
+    "nivel": "🟠",
+    "titulo": "DIAN propone calificar a 2.792 grandes contribuyentes para las vigencias fiscales 2027 y 2028"
   },
   "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/dian-senalo-que-soportes-requieren-los-participes-de-contratos-de-colaboracion-para-declarar-renta-2/": {
     "fecha_detectado": "2026-12-12T04:40:57.770069+00:00",
@@ -4954,6 +4979,11 @@
     "nivel": "🟢",
     "titulo": "Compensación de pérdidas fiscales en Colombia: Cómo aplicarla, plazos y ejemplos en 2026"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/concepto-dian-2284-de-2026-dependientes/": {
+    "fecha_detectado": "2026-12-16T23:37:34.715942+00:00",
+    "nivel": "🟠",
+    "titulo": "Concepto DIAN 2284 de 2026: Para deducir dependientes hay que contribuir efectivamente a su sostenimiento"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/conciliacion-de-cuentas-contables-cierre/": {
     "fecha_detectado": "2026-12-04T11:19:49.618988+00:00",
     "nivel": "🟢",
@@ -4993,6 +5023,11 @@
     "fecha_detectado": "2026-09-19T20:25:50.411394+00:00",
     "nivel": "🟡",
     "titulo": "Decretos para la reconstrucción en Colombia: efectos tributarios, contables y empresariales de las normas 1379 a 1389 de 2026"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/dependientes-en-la-declaracion-de-renta/": {
+    "fecha_detectado": "2026-12-16T23:37:34.715903+00:00",
+    "nivel": "🟢",
+    "titulo": "¿Quiénes pueden incluirse como dependientes en la declaración de renta?"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/diferencias-entre-la-contabilidad-y-el-formulario-350/": {
     "fecha_detectado": "2026-10-07T18:02:59.304565+00:00",
@@ -5048,6 +5083,11 @@
     "fecha_detectado": "2026-12-15T09:01:51.776935+00:00",
     "nivel": "🟠",
     "titulo": "Grandes contribuyentes 2027 y 2028: Proyecto DIAN y consulta por NIT"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/hijos-de-crianza-como-dependientes-declaracion-de-renta/": {
+    "fecha_detectado": "2026-12-16T23:37:34.715920+00:00",
+    "nivel": "🟢",
+    "titulo": "¿Pueden incluirse los hijos de crianza como dependientes económicos en la declaración de renta?"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/impuesto-al-patrimonio-de-la-propiedad-horizontal/": {
     "fecha_detectado": "2026-10-13T18:35:50.677178+00:00",
@@ -5228,6 +5268,11 @@
     "fecha_detectado": "2026-10-07T18:02:59.304609+00:00",
     "nivel": "🟢",
     "titulo": "¿Cómo aplicar la retención en la fuente por pagos al exterior en Colombia?"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/retencion-en-la-fuente-por-salarios/": {
+    "fecha_detectado": "2026-12-16T23:37:34.715865+00:00",
+    "nivel": "🟢",
+    "titulo": "Retención en la fuente por salarios en Colombia 2026: Cómo se calcula, tarifas y tabla actualizada"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/retencion-en-la-fuente-sobre-la-prima-de-servicios/": {
     "fecha_detectado": "2026-11-25T20:46:51.541981+00:00",
