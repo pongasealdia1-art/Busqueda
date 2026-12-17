@@ -154,6 +154,11 @@
     "nivel": "🟢",
     "titulo": "Modelo - Contrato individual de trabajo por duración de obra o labor determinada (Exclusivo afiliados)"
   },
+  "accounter.co::https://accounter.co/herramientas/modelo-otrosi-general-al-contrato-individual-de-trabajo-exclusivo-afiliados": {
+    "fecha_detectado": "2026-12-17T17:23:56.534454+00:00",
+    "nivel": "🟢",
+    "titulo": "Modelo - Otrosí general al contrato individual de trabajo (Exclusivo afiliados)"
+  },
   "accounter.co::https://accounter.co/herramientas/nuevo-liquidador-interactivo-de-sancion-por-correccion-con-beneficio-de-tasa-del-decreto-1419-de-2026-exclusivo-para-afiliados": {
     "fecha_detectado": "2026-10-07T18:03:02.159193+00:00",
     "nivel": "🟡",
@@ -1899,6 +1904,11 @@
     "nivel": "🟢",
     "titulo": "ANÁLISIS: Razones y pretextos: el debate sobre las exenciones tributarias de jueces y magistrados"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/analisis-tres-anos-de-impuesto-las-bebidas-azucaradas-cumplio-su-proposito": {
+    "fecha_detectado": "2026-12-17T17:23:56.208527+00:00",
+    "nivel": "🟢",
+    "titulo": "ANÁLISIS: Tres años de impuesto a las bebidas azucaradas: ¿cumplió su propósito?"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/andi-advierte-que-elevar-impuesto-de-renta-empresarial-al-40-afectaria": {
     "fecha_detectado": "2026-12-03T14:00:29.974089+00:00",
     "nivel": "🟢",
@@ -2118,6 +2128,11 @@
     "fecha_detectado": "2026-12-16T20:30:30.048686+00:00",
     "nivel": "🔴",
     "titulo": "EN VIVO: Continúa votación de la reforma tributaria en el Congreso"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/en-vivo-inicia-el-tercer-dia-de-votacion-de-la-reforma-tributaria": {
+    "fecha_detectado": "2026-12-17T17:23:56.208550+00:00",
+    "nivel": "🔴",
+    "titulo": "EN VIVO: Inicia el tercer día de votación de la reforma tributaria"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/en-vivo-siga-la-votacion-de-la-reforma-tributaria-en-las-plenarias-del-congreso": {
     "fecha_detectado": "2026-12-16T05:20:03.653160+00:00",
@@ -2353,6 +2368,11 @@
     "fecha_detectado": "2026-10-30T17:21:56.729163+00:00",
     "nivel": "🔴",
     "titulo": "Reforma tributaria pide eliminar IVA del 5 % y ampliar base del impuesto sobre la renta"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/reforma-tributaria-senado-aprueba-33-articulos-y-camara-31": {
+    "fecha_detectado": "2026-12-17T17:23:56.208554+00:00",
+    "nivel": "🔴",
+    "titulo": "REFORMA TRIBUTARIA: Senado aprueba 33 artículos y Cámara, 31"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/resolucion-modificaria-asuntos-relacionados-con-obligados-reportar-informacion": {
     "fecha_detectado": "2026-10-22T01:01:26.304436+00:00",
@@ -4638,6 +4658,11 @@
     "fecha_detectado": "2026-12-10T01:52:35.861476+00:00",
     "nivel": "🟠",
     "titulo": "Reporte de información sobre criptoactivos sería modificado por la DIAN"
+  },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/se-ajustarian-las-tarifas-del-impuesto-a-las-bebidas-ultraprocesadas-azucaradas-para-2027/": {
+    "fecha_detectado": "2026-12-17T17:23:52.523854+00:00",
+    "nivel": "🟢",
+    "titulo": "Se ajustarían las tarifas del impuesto a las bebidas ultraprocesadas azucaradas para 2027"
   },
   "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/tratamiento-tributario-de-la-adquisicion-de-inmuebles-con-recursos-del-conyuge/": {
     "fecha_detectado": "2026-12-11T04:54:59.177463+00:00",
