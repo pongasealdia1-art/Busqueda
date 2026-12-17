@@ -2424,6 +2424,11 @@
     "nivel": "🟢",
     "titulo": "Último día para obtener beneficio de reducción de sanciones en deudas tributarias"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/ultimos-dias-para-aprovechar-los-alivios-2026-en-bogota-con-60-de-descuento-en": {
+    "fecha_detectado": "2026-12-17T21:35:41.282336+00:00",
+    "nivel": "🟢",
+    "titulo": "Últimos días para aprovechar los ‘Alivios 2026’ en Bogotá con 60 % de descuento en intereses y sanciones"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/unificacion-de-jurisprudencia-radicacion-tardia-de-tornaguia-no-elimina": {
     "fecha_detectado": "2026-10-02T21:32:22.165511+00:00",
     "nivel": "🟢",
@@ -4213,6 +4218,11 @@
     "fecha_detectado": "2026-10-02T21:32:22.630389+00:00",
     "nivel": "🟢",
     "titulo": "Sujeto pasivo del impuesto"
+  },
+  "gerencie.com::https://www.gerencie.com/suspension-contrato-trabajo-mujer-embarazada.html": {
+    "fecha_detectado": "2026-12-17T21:35:41.735352+00:00",
+    "nivel": "🟢",
+    "titulo": "¿Se puede suspender el contrato de trabajo a una mujer embarazada o en lactancia?"
   },
   "gerencie.com::https://www.gerencie.com/suspension-del-trabajador-como-sancion-disciplinaria.html": {
     "fecha_detectado": "2026-10-02T01:51:04.113982+00:00",
