@@ -629,6 +629,11 @@
     "nivel": "🟠",
     "titulo": "Los contratos de importación de tecnología pueden registrarse ante la DIAN con firma digital o electrónica — Concepto DIAN 19134 de 2026"
   },
+  "accounter.co::https://accounter.co/normatividad/los-estados-financieros-intermedios-pueden-ser-de-proposito-general-o-especial-segun-su-finalidad-y-sus-usuarios-concepto-ctcp-2026-269": {
+    "fecha_detectado": "2026-12-18T21:24:09.228411+00:00",
+    "nivel": "🟠",
+    "titulo": "Los estados financieros intermedios pueden ser de propósito general o especial según su finalidad y sus usuarios — Concepto CTCP 2026-269"
+  },
   "accounter.co::https://accounter.co/normatividad/los-rendimientos-de-cuentas-de-ahorro-de-residentes-en-francia-son-intereses-del-convenio-y-colombia-puede-gravarlos-hasta-el-10-concepto-dian-19351-de-2026": {
     "fecha_detectado": "2026-12-02T14:41:03.861342+00:00",
     "nivel": "🟠",
@@ -1224,6 +1229,11 @@
     "nivel": "🟢",
     "titulo": "Amplían suspensión de listas para juntas de calificación de invalidez"
   },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/analisis-acuerdo-de-comercio-reciproco-con-ee-uu-la-promesa-laboral-que-colombia": {
+    "fecha_detectado": "2026-12-18T21:24:09.091447+00:00",
+    "nivel": "🟢",
+    "titulo": "ANÁLISIS: Acuerdo de Comercio Recíproco con EE UU: la promesa laboral que Colombia debe poder cumplir"
+  },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/analisis-cuando-el-territorio-deja-de-ser-frontera-la-deslocalizacion-territorial": {
     "fecha_detectado": "2026-10-09T02:36:32.163573+00:00",
     "nivel": "🟢",
@@ -1278,6 +1288,11 @@
     "fecha_detectado": "2026-10-26T17:47:01.489926+00:00",
     "nivel": "🟢",
     "titulo": "ANÁLISIS: La salud mental como dimensión de la estabilidad laboral reforzada: nuevos criterios de protección en la jurisprudencia"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/analisis-los-costos-de-nomina-luego-del-aumento-del-salario-minimo-para-el-2027": {
+    "fecha_detectado": "2026-12-18T21:24:09.091483+00:00",
+    "nivel": "🟢",
+    "titulo": "ANÁLISIS: Los costos de nómina luego del aumento del salario mínimo para el 2027"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/analisis-menos-mapa-y-mas-brujula-lo-que-la-sala-de-casacion-laboral-viene": {
     "fecha_detectado": "2026-11-18T23:40:38.604372+00:00",
