@@ -534,6 +534,11 @@
     "nivel": "🟠",
     "titulo": "La DIAN puede imponer la sanción por no declarar aunque el autodeclarativo esté en discusión judicial; la buena fe no la excluye — Sentencia 30716 de 2026"
   },
+  "accounter.co::https://accounter.co/normatividad/la-exclusion-de-iva-en-vehiculos-electricos-aplica-a-entidades-publicas-y-permite-devolucion-si-la-certificacion-upme-es-posterior-a-la-compra-concepto-dian-19664-de-2026": {
+    "fecha_detectado": "2026-12-18T17:00:07.460441+00:00",
+    "nivel": "🟠",
+    "titulo": "La exclusión de IVA en vehículos eléctricos aplica a entidades públicas y permite devolución si la certificación UPME es posterior a la compra — Concepto DIAN 19664 de 2026"
+  },
   "accounter.co::https://accounter.co/normatividad/la-exclusion-del-regimen-zese-opera-por-incumplimiento-de-requisitos-sin-depender-de-un-mayor-impuesto-ni-de-resolucion-autonoma-concepto-dian-16556-de-2026": {
     "fecha_detectado": "2026-10-29T17:42:16.634915+00:00",
     "nivel": "🟠",
@@ -543,6 +548,11 @@
     "fecha_detectado": "2026-12-08T00:54:54.711153+00:00",
     "nivel": "🟠",
     "titulo": "La exclusión del SIMPLE por no pagar no es automática si el incumplimiento obedeció a caso fortuito o fuerza mayor — Concepto DIAN 20261 de 2026"
+  },
+  "accounter.co::https://accounter.co/normatividad/la-ganancia-ocasional-por-donacion-de-inmuebles-se-determina-con-el-valor-fiscal-arts-277-y-303-et-no-con-el-valor-comercial-de-la-escritura-concepto-dian-19548-de-2026": {
+    "fecha_detectado": "2026-12-18T17:00:07.460401+00:00",
+    "nivel": "🟠",
+    "titulo": "La ganancia ocasional por donación de inmuebles se determina con el valor fiscal (arts. 277 y 303 ET), no con el valor comercial de la escritura — Concepto DIAN 19548 de 2026"
   },
   "accounter.co::https://accounter.co/normatividad/la-ley-2213-de-2022-solo-complementa-y-no-flexibiliza-el-regimen-de-notificaciones-del-et-concepto-dian-16343-de-2026": {
     "fecha_detectado": "2026-10-26T17:47:02.207135+00:00",
@@ -1014,6 +1024,11 @@
     "nivel": "🟠",
     "titulo": "DIAN - Prográmese, cuatro martes de capacitación para entender el Sistema de Factura Electrónica"
   },
+  "accounter.co::https://accounter.co/noticias/actualidad/dian-proyecto-de-resolucion-dian-calificacion-de-grandes-contribuyentes": {
+    "fecha_detectado": "2026-12-18T17:00:07.460344+00:00",
+    "nivel": "🟠",
+    "titulo": "DIAN - Proyecto de Resolución DIAN: calificación de Grandes Contribuyentes"
+  },
   "accounter.co::https://accounter.co/noticias/actualidad/dian-recaudo-mas-de-31-billones-para-la-reconstruccion-de-los-municipios-afectados-por-el-sismo": {
     "fecha_detectado": "2026-12-01T00:32:21.835096+00:00",
     "nivel": "🟠",
@@ -1449,6 +1464,11 @@
     "nivel": "🟢",
     "titulo": "Estos serán los valores del salario mínimo 2027 por días y por horas"
   },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/exequible-procedimiento-rapido-de-fuero-sindical-casos-de-estabilidad-laboral": {
+    "fecha_detectado": "2026-12-18T17:00:07.306683+00:00",
+    "nivel": "🟢",
+    "titulo": "Exequible procedimiento rápido de fuero sindical a casos de estabilidad laboral reforzada"
+  },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/exequible-redencion-de-la-pena-por-trabajo-establecida-en-la-reforma-laboral": {
     "fecha_detectado": "2026-10-06T17:31:03.160803+00:00",
     "nivel": "🟢",
@@ -1513,6 +1533,11 @@
     "fecha_detectado": "2026-09-23T20:47:38.519061+00:00",
     "nivel": "🟢",
     "titulo": "Ineficacia de traslado de un régimen pensional a otro no procede cuando quien demanda es pensionado"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/infografia-asi-puede-calcular-prestaciones-y-formalizar-el-trabajo-domestico": {
+    "fecha_detectado": "2026-12-18T17:00:07.306718+00:00",
+    "nivel": "🟢",
+    "titulo": "INFOGRAFÍA: Así puede calcular prestaciones y formalizar el trabajo doméstico"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/infografia-lo-pueden-despedir-por-no-justificar-el-retiro-de-cesantias": {
     "fecha_detectado": "2026-09-19T20:25:53.114566+00:00",
@@ -4659,6 +4684,11 @@
     "nivel": "🟢",
     "titulo": "Las retenciones asumidas económicamente no pueden deducirse en renta"
   },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/menores-de-edad-no-estan-obligados-a-declarar-renta-cuando-poseen-bienes-sujetos-al-usufructo-de-sus-padres/": {
+    "fecha_detectado": "2026-12-18T17:00:05.394058+00:00",
+    "nivel": "🟢",
+    "titulo": "Menores de edad no están obligados a declarar renta cuando poseen bienes sujetos al usufructo de sus padres"
+  },
   "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/mintransporte-fijo-las-bases-gravables-del-impuesto-sobre-vehiculos-automotores-para-2027/": {
     "fecha_detectado": "2026-12-08T00:54:54.126055+00:00",
     "nivel": "🟢",
@@ -4823,6 +4853,11 @@
     "fecha_detectado": "2026-12-15T09:01:53.293782+00:00",
     "nivel": "🟢",
     "titulo": "Trabajadores proponen aumentar el salario mínimo de 2027 en un 16 % y empresarios en un 6,77 %"
+  },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/informacion-para-empresas/2026/12/tratamiento-contable-de-cuentas-por-cobrar-sin-contraprestacion-entre-partes-relacionadas/": {
+    "fecha_detectado": "2026-12-18T17:00:05.394105+00:00",
+    "nivel": "🟢",
+    "titulo": "Tratamiento contable de cuentas por cobrar sin contraprestación entre partes relacionadas"
   },
   "nexiamya.com.co::https://nexiamya.com.co/liquidacion-de-impuestos": {
     "fecha_detectado": "2026-09-19T20:25:55.897045+00:00",
