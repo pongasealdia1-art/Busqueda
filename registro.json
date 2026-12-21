@@ -1319,6 +1319,11 @@
     "nivel": "🟢",
     "titulo": "ANÁLISIS: Radiografía del sistema pensional: lo que nos deja el 2026"
   },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/analisis-salario-minimo-2027-el-efecto-domino-de-un-aumento": {
+    "fecha_detectado": "2026-12-21T23:53:27.008364+00:00",
+    "nivel": "🟢",
+    "titulo": "ANÁLISIS: Salario mínimo 2027: el efecto dominó de un aumento"
+  },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/asi-puede-calcular-la-prima-de-diciembre-del-trabajo-domestico": {
     "fecha_detectado": "2026-12-10T01:52:37.483654+00:00",
     "nivel": "🟢",
@@ -1883,6 +1888,11 @@
     "fecha_detectado": "2026-12-21T20:30:43.283932+00:00",
     "nivel": "🔴",
     "titulo": "ANÁLISIS: Nómina 2027: el salario mínimo y el impacto laboral de la reforma tributaria"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/laboral/analisis-salario-minimo-2027-el-efecto-domino-de-un-aumento": {
+    "fecha_detectado": "2026-12-21T23:53:27.008207+00:00",
+    "nivel": "🟢",
+    "titulo": "ANÁLISIS: Salario mínimo 2027: el efecto dominó de un aumento"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/laboral/conozca-la-rentabilidad-minima-para-fondos-de-pensiones-y-cesantias": {
     "fecha_detectado": "2026-11-12T19:15:46.589584+00:00",
