@@ -409,6 +409,11 @@
     "nivel": "🟠",
     "titulo": "En la renta por comparación patrimonial se resta el impuesto de renta efectivamente pagado en el año, no el solo causado — Concepto DIAN 16547 de 2026"
   },
+  "accounter.co::https://accounter.co/normatividad/en-propiedad-horizontal-contador-y-administrador-responden-por-una-informacion-contable-confiable-verificable-y-soportada-concepto-ctcp-2026-271": {
+    "fecha_detectado": "2026-12-21T20:30:43.656366+00:00",
+    "nivel": "🟠",
+    "titulo": "En propiedad horizontal, contador y administrador responden por una información contable confiable, verificable y soportada — Concepto CTCP 2026-271"
+  },
   "accounter.co::https://accounter.co/normatividad/en-propiedad-horizontal-el-revisor-fiscal-no-puede-imponer-que-los-soportes-contables-se-consulten-solo-de-forma-presencial-concepto-ctcp-2026-257": {
     "fecha_detectado": "2026-12-01T00:32:21.835081+00:00",
     "nivel": "🟠",
@@ -533,6 +538,11 @@
     "fecha_detectado": "2026-12-08T00:54:54.711178+00:00",
     "nivel": "🟠",
     "titulo": "La DIAN puede imponer la sanción por no declarar aunque el autodeclarativo esté en discusión judicial; la buena fe no la excluye — Sentencia 30716 de 2026"
+  },
+  "accounter.co::https://accounter.co/normatividad/la-entidad-puede-pagar-los-gastos-de-viaje-del-revisor-fiscal-pero-financiarle-capacitaciones-se-rige-por-las-reglas-eticas-de-regalos-e-invitaciones-concepto-ctcp-2026-275": {
+    "fecha_detectado": "2026-12-21T20:30:43.656408+00:00",
+    "nivel": "🟠",
+    "titulo": "La entidad puede pagar los gastos de viaje del Revisor Fiscal, pero financiarle capacitaciones se rige por las reglas éticas de regalos e invitaciones — Concepto CTCP 2026-275"
   },
   "accounter.co::https://accounter.co/normatividad/la-exclusion-de-iva-en-vehiculos-electricos-aplica-a-entidades-publicas-y-permite-devolucion-si-la-certificacion-upme-es-posterior-a-la-compra-concepto-dian-19664-de-2026": {
     "fecha_detectado": "2026-12-18T17:00:07.460441+00:00",
@@ -1299,6 +1309,11 @@
     "nivel": "🟢",
     "titulo": "ANÁLISIS: Menos mapa y más brújula: lo que la Sala de Casación Laboral viene diciendo en derecho colectivo del trabajo"
   },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/analisis-nomina-2027-el-salario-minimo-y-el-impacto-laboral-de-la-reforma": {
+    "fecha_detectado": "2026-12-21T20:30:43.284079+00:00",
+    "nivel": "🔴",
+    "titulo": "ANÁLISIS: Nómina 2027: el salario mínimo y el impacto laboral de la reforma tributaria"
+  },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/analisis-radiografia-del-sistema-pensional-lo-que-nos-deja-el-2026": {
     "fecha_detectado": "2026-12-06T23:42:50.070164+00:00",
     "nivel": "🟢",
@@ -1558,6 +1573,11 @@
     "fecha_detectado": "2026-09-19T20:25:53.114566+00:00",
     "nivel": "🟢",
     "titulo": "INFOGRAFÍA: ¿Lo pueden despedir por no justificar el retiro de cesantías?"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/infografia-que-tienen-derecho-los-trabajadores-que-devengan-hasta-dos-salarios": {
+    "fecha_detectado": "2026-12-21T20:30:43.284099+00:00",
+    "nivel": "🟢",
+    "titulo": "INFOGRAFÍA: ¿A qué tienen derecho los trabajadores que devengan hasta dos salarios mínimos?"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/infografia-quienes-tienen-derecho-la-dotacion-de-trabajo": {
     "fecha_detectado": "2026-09-26T00:58:54.928419+00:00",
@@ -1859,6 +1879,11 @@
     "nivel": "🟢",
     "titulo": "Ponencia de ‘Ley de Rescate Económico’ plantea arancel judicial"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/laboral/analisis-nomina-2027-el-salario-minimo-y-el-impacto-laboral-de-la-reforma": {
+    "fecha_detectado": "2026-12-21T20:30:43.283932+00:00",
+    "nivel": "🔴",
+    "titulo": "ANÁLISIS: Nómina 2027: el salario mínimo y el impacto laboral de la reforma tributaria"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/laboral/conozca-la-rentabilidad-minima-para-fondos-de-pensiones-y-cesantias": {
     "fecha_detectado": "2026-11-12T19:15:46.589584+00:00",
     "nivel": "🟢",
@@ -2149,6 +2174,11 @@
     "nivel": "🟠",
     "titulo": "Dian revisa si subsidios de vivienda VIS deben declararse como ingresos gravados en renta"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/dian-suspendio-estos-dos-servicios-temporalmente": {
+    "fecha_detectado": "2026-12-21T20:30:43.284001+00:00",
+    "nivel": "🟠",
+    "titulo": "Dian suspendió estos dos servicios temporalmente"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/dian-toma-medidas-por-aumento-de-solicitudes-de-devolucion-de-iva-de-vehiculos": {
     "fecha_detectado": "2026-10-06T17:31:03.160676+00:00",
     "nivel": "🟠",
@@ -2224,6 +2254,11 @@
     "nivel": "🟢",
     "titulo": "Estos gremios integrarán la Comisión de Gestión Tributaria y Aduanera"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/estos-seran-los-valores-del-impuesto-sobre-vehiculos-para-el-2027": {
+    "fecha_detectado": "2026-12-21T20:30:43.283975+00:00",
+    "nivel": "🟢",
+    "titulo": "Estos serán los valores del impuesto sobre vehículos para el 2027"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/exequible-patrimonio-liquido-para-sancionar-no-contribuyentes-en-declaracion-de": {
     "fecha_detectado": "2026-09-19T20:25:53.113849+00:00",
     "nivel": "🟢",
@@ -2258,6 +2293,11 @@
     "fecha_detectado": "2026-10-02T21:32:22.165442+00:00",
     "nivel": "🟢",
     "titulo": "Fogacoop instruye a cooperativas sobre mejores prácticas de gobierno"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/gobierno-actualiza-normas-de-auditoria-y-aseguramiento-de-informacion": {
+    "fecha_detectado": "2026-12-21T20:30:43.283991+00:00",
+    "nivel": "🟢",
+    "titulo": "Gobierno actualiza normas de auditoría y aseguramiento de información financiera"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/gobierno-adopta-alivios-tributarios-para-afectados-por-el-terremoto": {
     "fecha_detectado": "2026-09-19T20:25:53.113691+00:00",
@@ -4699,6 +4739,11 @@
     "nivel": "🟢",
     "titulo": "Estos serían los plazos para presentar impuestos de Bogotá en 2027"
   },
+  "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/impuesto-minimo-pagado-en-el-exterior-puede-generar-descuento-tributario-en-colombia/": {
+    "fecha_detectado": "2026-12-21T20:30:42.511645+00:00",
+    "nivel": "🟢",
+    "titulo": "Impuesto mínimo pagado en el exterior puede generar descuento tributario en Colombia"
+  },
   "incp.org.co::https://incp.org.co/publicaciones/infoincp-publicaciones/impuestos/2026/12/las-retenciones-asumidas-economicamente-no-pueden-deducirse-en-renta/": {
     "fecha_detectado": "2026-12-04T19:59:48.870358+00:00",
     "nivel": "🟢",
@@ -5119,6 +5164,11 @@
     "nivel": "🟢",
     "titulo": "¿Quiénes pueden incluirse como dependientes en la declaración de renta?"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/devolucion-del-iva-efectiva-reforma-tributaria-2026/": {
+    "fecha_detectado": "2026-12-21T20:30:40.733377+00:00",
+    "nivel": "🔴",
+    "titulo": "Devolución del IVA y EfectIVA en la reforma tributaria 2026: ¿Qué pasó con EfectIVA?"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/diferencias-entre-la-contabilidad-y-el-formulario-350/": {
     "fecha_detectado": "2026-10-07T18:02:59.304565+00:00",
     "nivel": "🟢",
@@ -5409,6 +5459,11 @@
     "nivel": "🟠",
     "titulo": "Sanciones en la declaración de renta de personas naturales: Guía práctica para evitarlas y responder ante la DIAN"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/simulador-reforma-tributaria-2026-2027/": {
+    "fecha_detectado": "2026-12-21T20:30:40.733405+00:00",
+    "nivel": "🔴",
+    "titulo": "Simulador comparativo de la Reforma Tributaria 2026–2027: ¿Cómo impacta tu bolsillo y tu empresa?"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/sobretasa-de-renta/": {
     "fecha_detectado": "2026-12-08T00:54:52.512000+00:00",
     "nivel": "🟢",
@@ -5423,6 +5478,11 @@
     "fecha_detectado": "2026-09-19T20:25:50.411478+00:00",
     "nivel": "🟢",
     "titulo": "Tabla de retención en la fuente por IVA 2024"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/tarifas-del-impuesto-de-renta-para-personas-naturales/": {
+    "fecha_detectado": "2026-12-21T20:30:40.733563+00:00",
+    "nivel": "🟢",
+    "titulo": "Tarifas del impuesto de renta para personas naturales 2027: Tabla art. 241 ET"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/tarifas-y-cuantias-minimas-de-retencion-en-la-fuente/": {
     "fecha_detectado": "2026-12-01T00:32:00.639109+00:00",
