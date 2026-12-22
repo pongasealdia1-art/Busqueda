@@ -949,10 +949,20 @@
     "nivel": "🟢",
     "titulo": "Asuntos Legales - Reforma al marco de compliance expedida por la SuperSociedades"
   },
+  "accounter.co::https://accounter.co/noticias/actualidad/asuntos-legales-su-empresa-arrienda-inmuebles-propios-el-codigo-ciiu-6810-puede-obligarlo-a-tener-un-sistema-de-cumplimiento-en-2027": {
+    "fecha_detectado": "2026-12-22T18:26:21.735590+00:00",
+    "nivel": "🟢",
+    "titulo": "Asuntos Legales - ¿Su empresa arrienda inmuebles propios? El código CIIU 6810 puede obligarlo a tener un sistema de cumplimiento en 2027"
+  },
   "accounter.co::https://accounter.co/noticias/actualidad/autorretencion-especial-los-topes-minimos-de-renta-tambien-cuentan": {
     "fecha_detectado": "2026-10-01T17:37:57.634237+00:00",
     "nivel": "🟢",
     "titulo": "Editorial Accounter | Autorretención especial: los topes mínimos de renta también cuentan"
+  },
+  "accounter.co::https://accounter.co/noticias/actualidad/congreso-aprueba-texto-conciliado-con-ajustes-en-renta-iva-y-gmf-proyecto-de-ley-477-de-2026-camara-y-328-de-2026-senado": {
+    "fecha_detectado": "2026-12-22T18:26:21.735559+00:00",
+    "nivel": "🟢",
+    "titulo": "Congreso aprueba texto conciliado con ajustes en renta, IVA y GMF – Proyecto de Ley 477 de 2026 Cámara y 328 de 2026 Senado"
   },
   "accounter.co::https://accounter.co/noticias/actualidad/ctcp-ampliado-el-plazo-para-la-recepcion-de-comentarios-sobre-el-documento-de-discusion-publica-norma-internacional-de-auditoria-para-entidades-menos-complejas-nia-para-emc": {
     "fecha_detectado": "2026-11-26T20:38:58.905415+00:00",
@@ -1099,6 +1109,11 @@
     "nivel": "🟢",
     "titulo": "Editorial Tributar Asesores SAS - Sobretasa de renta de la ley de rescate: los bancos la pagarían desde $6.300 millones de renta y las demás empresas desde $2.000 millones — Documento TRIBUTAR-io 1035 de 2026"
   },
+  "accounter.co::https://accounter.co/noticias/actualidad/estatuto-co-reforma-tributaria-2026-analisis-de-los-88-articulos-del-estatuto-tributario-afectados-por-el-texto-conciliado-de-la-ley-de-rescate-economico": {
+    "fecha_detectado": "2026-12-22T18:26:21.735566+00:00",
+    "nivel": "🔴",
+    "titulo": "Estatuto.co - Reforma tributaria 2026: análisis de los 88 artículos del Estatuto Tributario afectados por el texto conciliado de la Ley de Rescate Económico"
+  },
   "accounter.co::https://accounter.co/noticias/actualidad/hacienda-bogota-un-salvavidas-para-ponerse-al-dia-con-bogota-alivios-del-60-para-impuestos-y-otras-deudas-con-el-distrito": {
     "fecha_detectado": "2026-10-05T19:51:31.547357+00:00",
     "nivel": "🟢",
@@ -1163,6 +1178,11 @@
     "fecha_detectado": "2026-11-12T19:15:47.106947+00:00",
     "nivel": "🟢",
     "titulo": "Accounter | Factura en diciembre, retención en enero: el descuento pertenece al año del ingreso"
+  },
+  "accounter.co::https://accounter.co/noticias/editorial/iva-cambia-por-etapas-beneficio-hibrido-particular": {
+    "fecha_detectado": "2026-12-22T18:26:21.735498+00:00",
+    "nivel": "🟢",
+    "titulo": "Accounter | El IVA cambia por etapas: el beneficio del híbrido particular tiene fecha de vencimiento"
   },
   "accounter.co::https://accounter.co/sin-categoria/seminario-pago-reforma-pensional-cuenta-regresiva-al-1-de-abril-de-2027": {
     "fecha_detectado": "2026-11-27T20:24:55.980814+00:00",
@@ -1944,6 +1964,11 @@
     "nivel": "🟡",
     "titulo": "Aclaran alcance de beneficios tributarios y aduaneros del Decreto 1419/26"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/alternativas-que-ofrece-la-dian-para-solicitudes-de-devolucion-y-compensacion": {
+    "fecha_detectado": "2026-12-22T18:26:21.514586+00:00",
+    "nivel": "🟠",
+    "titulo": "Alternativas que ofrece la Dian para solicitudes de devolución y compensación"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/analisis-68-billones-en-demandas-en-un-solo-ano-el-arbitraje-tributario-como": {
     "fecha_detectado": "2026-11-20T19:20:57.450015+00:00",
     "nivel": "🟢",
@@ -2268,6 +2293,11 @@
     "fecha_detectado": "2026-12-21T20:30:43.283975+00:00",
     "nivel": "🟢",
     "titulo": "Estos serán los valores del impuesto sobre vehículos para el 2027"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/estos-son-los-alivios-tributarios-que-trae-la-ley-de-rescate-economico": {
+    "fecha_detectado": "2026-12-22T18:26:21.514549+00:00",
+    "nivel": "🟢",
+    "titulo": "Estos son los alivios tributarios que trae la ‘Ley de Rescate Económico’"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/exequible-patrimonio-liquido-para-sancionar-no-contribuyentes-en-declaracion-de": {
     "fecha_detectado": "2026-09-19T20:25:53.113849+00:00",
@@ -3239,6 +3269,11 @@
     "nivel": "🟢",
     "titulo": "Declaración de IVA: quiénes la presentan, periodos y cuándo se paga"
   },
+  "gerencie.com::https://www.gerencie.com/declaracion-juramentada.html": {
+    "fecha_detectado": "2026-12-22T18:26:21.894905+00:00",
+    "nivel": "🟢",
+    "titulo": "Declaración juramentada o extrajuicio: qué es, cómo se hace y su valor como prueba"
+  },
   "gerencie.com::https://www.gerencie.com/deduccion-por-perdida-de-inventarios.html": {
     "fecha_detectado": "2026-11-14T21:46:29.137041+00:00",
     "nivel": "🟢",
@@ -3368,6 +3403,11 @@
     "fecha_detectado": "2026-10-04T16:04:48.228047+00:00",
     "nivel": "🟢",
     "titulo": "Facultades ultra y extra petita en el derecho laboral"
+  },
+  "gerencie.com::https://www.gerencie.com/falsa-tradicion.html": {
+    "fecha_detectado": "2026-12-22T18:26:21.894869+00:00",
+    "nivel": "🟢",
+    "titulo": "Falsa tradición: qué es, cómo se reconoce y cómo sanearla"
   },
   "gerencie.com::https://www.gerencie.com/finalidad-del-recurso-de-casacion-en-materia-laboral.html": {
     "fecha_detectado": "2026-10-04T16:04:48.228078+00:00",
