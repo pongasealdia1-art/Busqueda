@@ -954,6 +954,11 @@
     "nivel": "🟠",
     "titulo": "Asuntos Legales - Exógena en concesiones: ¿Quién reporta qué a la DIAN?"
   },
+  "accounter.co::https://accounter.co/noticias/actualidad/asuntos-legales-la-dian-se-demoro-en-devolver-su-saldo-a-favor": {
+    "fecha_detectado": "2026-12-28T21:46:01.366803+00:00",
+    "nivel": "🟠",
+    "titulo": "Asuntos Legales - ¿La DIAN se demoró en devolver su saldo a favor?"
+  },
   "accounter.co::https://accounter.co/noticias/actualidad/asuntos-legales-que-cambia-con-la-derogatoria-de-once-circulares-laborales": {
     "fecha_detectado": "2026-10-13T18:35:58.388309+00:00",
     "nivel": "🟡",
@@ -1048,6 +1053,11 @@
     "fecha_detectado": "2026-11-18T19:41:25.757791+00:00",
     "nivel": "🟠",
     "titulo": "DIAN habilita en Muisca el formulario 260 para cerca de 24 mil contribuyentes del RST que pueden acogerse a los alivios del Decreto 1419 de 2026"
+  },
+  "accounter.co::https://accounter.co/noticias/actualidad/dian-implementa-alternativas-de-atencion-para-solicitudes-de-devolucion-y-compensacion": {
+    "fecha_detectado": "2026-12-28T21:46:01.366780+00:00",
+    "nivel": "🟠",
+    "titulo": "DIAN implementa alternativas de atención para solicitudes de devolución y compensación"
   },
   "accounter.co::https://accounter.co/noticias/actualidad/dian-intensifica-acciones-para-recuperar-mas-de-128-billones-en-retenciones-en-la-fuente": {
     "fecha_detectado": "2026-09-19T20:25:56.024176+00:00",
@@ -1764,6 +1774,11 @@
     "nivel": "🟡",
     "titulo": "Once circulares laborales que nadie va a extrañar"
   },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/ordenan-colpensiones-reconocer-pension-victima-de-violencia-intrafamiliar-y": {
+    "fecha_detectado": "2026-12-28T21:46:01.101773+00:00",
+    "nivel": "🟢",
+    "titulo": "Ordenan a Colpensiones reconocer pensión a víctima de violencia intrafamiliar y aplicar enfoque de género"
+  },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/pantallazos-de-whatsapp-impresos-son-prueba-documental-en-procesos-laborales": {
     "fecha_detectado": "2026-09-19T20:25:53.114380+00:00",
     "nivel": "🟢",
@@ -1999,6 +2014,11 @@
     "nivel": "🟠",
     "titulo": "DIAN reporta aumento del 50,7 % en aprehensiones por contrabando"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/penal/diferimiento-del-iva-para-microempresas-en-la-ley-de-rescate-economico-requisitos-y": {
+    "fecha_detectado": "2026-12-28T21:46:01.101682+00:00",
+    "nivel": "🟢",
+    "titulo": "Diferimiento del IVA para microempresas en la Ley de Rescate Económico: requisitos y blindaje penal"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/2-de-octubre-vence-plazo-para-tercer-pago-del-impuesto-predial-por-cuotas-en": {
     "fecha_detectado": "2026-10-01T17:37:54.870026+00:00",
     "nivel": "🔴",
@@ -2088,6 +2108,11 @@
     "fecha_detectado": "2026-10-28T17:31:54.065201+00:00",
     "nivel": "🟠",
     "titulo": "Así se verifica si una factura electrónica fue validada por la Dian"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/atencion-dian-definio-el-valor-de-la-unidad-de-valor-tributario-uvt-para-el": {
+    "fecha_detectado": "2026-12-28T21:46:01.101652+00:00",
+    "nivel": "🟠",
+    "titulo": "ATENCIÓN: Dian definió el valor de la Unidad de Valor Tributario (UVT) para el 2027"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/auditoria-fortalece-estructura-cientifica-de-revista-control-visible": {
     "fecha_detectado": "2026-10-01T17:37:54.870008+00:00",
@@ -2389,6 +2414,11 @@
     "nivel": "🟢",
     "titulo": "Fallo que declaró inexequible tipificación de incumplimientos laborales como infracción aduanera"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/fallo-que-extiende-procuradores-judiciales-i-exencion-de-renta-del-25-que": {
+    "fecha_detectado": "2026-12-28T21:46:01.101698+00:00",
+    "nivel": "🟢",
+    "titulo": "Fallo que extiende a procuradores judiciales I exención de renta del 25 % que aplica a los jueces"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/fogacoop-instruye-cooperativas-sobre-mejores-practicas-de-gobierno": {
     "fecha_detectado": "2026-10-02T21:32:22.165442+00:00",
     "nivel": "🟢",
@@ -2433,6 +2463,11 @@
     "fecha_detectado": "2026-09-19T20:25:53.114170+00:00",
     "nivel": "🟢",
     "titulo": "La reducción del recaudo tributario y el uso de medios electrónicos"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/ley-de-rescate-economico-cambios-tributarios-y-medidas-de-austeridad": {
+    "fecha_detectado": "2026-12-28T21:46:01.101709+00:00",
+    "nivel": "🟢",
+    "titulo": "Ley de Rescate Económico: cambios tributarios y medidas de austeridad"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/minhacienda-descarta-impuesto-de-renta-para-trabajadores-que-reciban-35": {
     "fecha_detectado": "2026-12-02T09:38:30.515593+00:00",
@@ -5184,6 +5219,11 @@
     "nivel": "🟢",
     "titulo": "¿Cuál es la diferencia entre bienes gravados, exentos y excluidos de IVA?"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/bienes-servicios-pasan-a-gravados-iva/": {
+    "fecha_detectado": "2026-12-28T21:45:55.107808+00:00",
+    "nivel": "🟢",
+    "titulo": "Bienes y servicios que pasan a gravados con IVA en 2027: Lista de excluidos y exentos en la Ley 2646"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/bonos-y-tarjetas-regalo/": {
     "fecha_detectado": "2026-11-19T19:41:27.877255+00:00",
     "nivel": "🟢",
@@ -5238,6 +5278,11 @@
     "fecha_detectado": "2026-10-05T19:51:26.412176+00:00",
     "nivel": "🟢",
     "titulo": "Cesantías y cuentas AFC: Tratamiento tributario, retiros y requisitos para conservar el beneficio"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/cierre-de-establecimientos-de-comercio-que-no-expiden-factura-electronica/": {
+    "fecha_detectado": "2026-12-28T21:45:55.107858+00:00",
+    "nivel": "🟠",
+    "titulo": "Cierre de establecimientos por la DIAN: Nuevas causales POS y fin del cierre por no facturar (Ley 2646)"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/codigos-de-responsabilidades-tributarias-dentro-del-rut/": {
     "fecha_detectado": "2026-11-25T20:46:51.541944+00:00",
@@ -5499,6 +5544,11 @@
     "nivel": "🟢",
     "titulo": "Productos excluidos de IVA en Colombia: lista del artículo 424 y cómo tratarlos"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/proveedor-tecnologico-dian-facturacion/": {
+    "fecha_detectado": "2026-12-28T21:45:55.107872+00:00",
+    "nivel": "🟠",
+    "titulo": "Proveedor tecnológico DIAN de facturación electrónica: Nuevas obligaciones e infracciones (Ley 2646)"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/que-es-el-cierre-fiscal/": {
     "fecha_detectado": "2026-12-10T01:52:34.145319+00:00",
     "nivel": "🟢",
@@ -5638,6 +5688,11 @@
     "fecha_detectado": "2026-11-23T22:59:06.525025+00:00",
     "nivel": "🟢",
     "titulo": "Tabla de retención en la fuente 2026: cuantías mínimas, tarifas y autorretención"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/tabla-de-retencion-en-la-fuente-2027/": {
+    "fecha_detectado": "2026-12-28T21:45:55.107841+00:00",
+    "nivel": "🟢",
+    "titulo": "Tabla de retención en la fuente 2027: Bases en UVT y tarifas"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/tabla-de-retencion-en-la-fuente-por-iva-2024/": {
     "fecha_detectado": "2026-09-19T20:25:50.411478+00:00",
