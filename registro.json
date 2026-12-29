@@ -734,6 +734,11 @@
     "nivel": "🟠",
     "titulo": "Persona natural obligada a llevar contabilidad no aplica el devengo a sus ingresos laborales — Concepto DIAN 18691 de 2026"
   },
+  "accounter.co::https://accounter.co/normatividad/prescripcion-de-dividendos-y-remanentes-de-asociados-ausentes-en-la-liquidacion-oficio-supersociedades-220-286212-de-2026": {
+    "fecha_detectado": "2026-12-29T19:18:39.507132+00:00",
+    "nivel": "🟢",
+    "titulo": "Prescripción de dividendos y remanentes de asociados ausentes en la liquidación — Oficio Supersociedades 220-286212 de 2026"
+  },
   "accounter.co::https://accounter.co/normatividad/prestar-el-100-de-los-servicios-a-una-sola-entidad-extranjera-no-basta-por-si-solo-para-configurar-vinculacion-economica-en-precios-de-transferencia-concepto-dian-19506-de-2026": {
     "fecha_detectado": "2026-12-16T20:30:30.235928+00:00",
     "nivel": "🟠",
@@ -823,6 +828,11 @@
     "fecha_detectado": "2026-10-27T21:33:50.995716+00:00",
     "nivel": "🟢",
     "titulo": "Revelación de préstamos a accionistas como operaciones con partes relacionadas — Oficio Supersociedades 115-317589 de 2026"
+  },
+  "accounter.co::https://accounter.co/normatividad/revisor-fiscal-puede-vincularse-por-contrato-laboral-o-de-servicios-sin-formato-oficial-de-la-superintendencia-oficio-supersociedades-220-316811-de-2026": {
+    "fecha_detectado": "2026-12-29T19:18:39.507104+00:00",
+    "nivel": "🟢",
+    "titulo": "Revisor fiscal puede vincularse por contrato laboral o de servicios, sin formato oficial de la Superintendencia — Oficio Supersociedades 220-316811 de 2026"
   },
   "accounter.co::https://accounter.co/normatividad/sancion-moratoria-por-cesantias-no-consignadas-no-opera-de-forma-automatica-concepto-mintrabajo-33535-de-2026": {
     "fecha_detectado": "2026-11-20T19:20:57.909742+00:00",
@@ -2123,6 +2133,11 @@
     "fecha_detectado": "2026-11-23T22:59:12.153450+00:00",
     "nivel": "🟢",
     "titulo": "Bogotá presenta su nuevo Estatuto Tributario en el marco de los 100 años de la Secretaría de Hacienda"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/calendario-tributario-bogota-2027-conozca-fechas-descuentos-y-nueva-sobretasa": {
+    "fecha_detectado": "2026-12-29T19:18:39.229873+00:00",
+    "nivel": "🔴",
+    "titulo": "Calendario tributario Bogotá 2027, Conozca fechas, descuentos y nueva sobretasa de alumbrado público"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/camara-aprueba-los-primeros-articulos-de-la-reforma-tributaria": {
     "fecha_detectado": "2026-12-16T23:37:38.939813+00:00",
@@ -3688,6 +3703,11 @@
     "fecha_detectado": "2026-10-03T15:19:49.764219+00:00",
     "nivel": "🟢",
     "titulo": "Impuesto de renta en el contrato de cuentas en participación"
+  },
+  "gerencie.com::https://www.gerencie.com/impuesto-a-las-ventas-en-la-importacion-de-servicios.html": {
+    "fecha_detectado": "2026-12-29T19:18:39.701467+00:00",
+    "nivel": "🟢",
+    "titulo": "IVA en la importación de servicios: retención del 100% y el llamado IVA teórico"
   },
   "gerencie.com::https://www.gerencie.com/impuesto-a-las-ventas.html": {
     "fecha_detectado": "2026-09-19T20:25:56.249133+00:00",
@@ -5478,6 +5498,11 @@
     "fecha_detectado": "2026-12-24T22:18:07.210585+00:00",
     "nivel": "🟢",
     "titulo": "IVA servicios de nube, hosting y software: 5 % desde 2028"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/iva-servicios-turisticos-residentes-exterior/": {
+    "fecha_detectado": "2026-12-29T19:18:36.665532+00:00",
+    "nivel": "🟢",
+    "titulo": "IVA servicios turísticos para residentes en el exterior: Tarifas desde 2027"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/ley-2643-de-2026-impuesto-al-consumo-cigarrillos-vapeadores/": {
     "fecha_detectado": "2026-12-23T18:20:21.612743+00:00",
