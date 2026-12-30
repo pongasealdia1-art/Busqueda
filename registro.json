@@ -89,6 +89,11 @@
     "nivel": "🟢",
     "titulo": "Modelo - Contrato individual de trabajo a término fijo (Salario básico + comisiones)(Exclusivo afiliados)"
   },
+  "accounter.co::https://accounter.co/herramientas/excel-comparativo-ley-2646-de-2026-frente-al-estatuto-tributario-como-estaba-y-como-quedo-exclusivo-afiliados": {
+    "fecha_detectado": "2026-12-30T23:17:26.759218+00:00",
+    "nivel": "🟢",
+    "titulo": "(Excel) Comparativo Ley 2646 de 2026 frente al Estatuto Tributario: cómo estaba y cómo quedó (Exclusivo afiliados)"
+  },
   "accounter.co::https://accounter.co/herramientas/liquidacion-de-intereses-moratorios-octubre-de-2026": {
     "fecha_detectado": "2026-10-06T17:31:03.480417+00:00",
     "nivel": "🟡",
@@ -974,6 +979,11 @@
     "nivel": "🟠",
     "titulo": "Asuntos Legales - ¿La DIAN se demoró en devolver su saldo a favor?"
   },
+  "accounter.co::https://accounter.co/noticias/actualidad/asuntos-legales-la-salud-mental-y-sus-desafios-en-las-relaciones-laborales": {
+    "fecha_detectado": "2026-12-30T23:17:26.759255+00:00",
+    "nivel": "🟢",
+    "titulo": "Asuntos Legales - La salud mental y sus desafíos en las relaciones laborales"
+  },
   "accounter.co::https://accounter.co/noticias/actualidad/asuntos-legales-que-cambia-con-la-derogatoria-de-once-circulares-laborales": {
     "fecha_detectado": "2026-10-13T18:35:58.388309+00:00",
     "nivel": "🟡",
@@ -1669,6 +1679,11 @@
     "nivel": "🟢",
     "titulo": "INFOGRAFÍA: ¿A qué tienen derecho los trabajadores que devengan hasta dos salarios mínimos?"
   },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/infografia-quien-debe-tramitar-las-incapacidades-y-que-obligaciones-tienen-eps-y": {
+    "fecha_detectado": "2026-12-30T23:17:26.599965+00:00",
+    "nivel": "🟢",
+    "titulo": "INFOGRAFÍA: ¿Quién debe tramitar las incapacidades y qué obligaciones tienen EPS y empleadores?"
+  },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/infografia-quienes-tienen-derecho-la-dotacion-de-trabajo": {
     "fecha_detectado": "2026-09-26T00:58:54.928419+00:00",
     "nivel": "🟢",
@@ -1848,6 +1863,11 @@
     "fecha_detectado": "2026-09-19T20:25:53.114604+00:00",
     "nivel": "🟢",
     "titulo": "Reforma pensional: cuidar no es lo mismo que ser madre"
+  },
+  "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/salario-minimo-y-ley-de-rescate-la-nomina-se-encarece-dos-veces": {
+    "fecha_detectado": "2026-12-30T23:17:26.599928+00:00",
+    "nivel": "🟢",
+    "titulo": "Salario mínimo y Ley de Rescate: la nómina se encarece dos veces"
   },
   "ambitojuridico.com (laboral)::https://www.ambitojuridico.com/noticias/laboral/seis-entidades-del-gobierno-analizan-cifras-para-definicion-del-salario-minimo": {
     "fecha_detectado": "2026-11-13T18:52:36.208157+00:00",
@@ -2148,6 +2168,11 @@
     "fecha_detectado": "2026-12-16T23:37:38.939813+00:00",
     "nivel": "🔴",
     "titulo": "Cámara aprueba los primeros artículos de la reforma tributaria"
+  },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/ciberataque-afecta-servicios-de-la-dian": {
+    "fecha_detectado": "2026-12-30T23:17:26.599797+00:00",
+    "nivel": "🟠",
+    "titulo": "Ciberataque afecta servicios de la Dian"
   },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/cobertura-del-contrato-de-seguro-no-se-extiende-riesgos-cuyas-sanciones-el": {
     "fecha_detectado": "2026-10-28T21:58:26.982883+00:00",
@@ -5329,6 +5354,11 @@
     "nivel": "🟢",
     "titulo": "Compensación de pérdidas fiscales en Colombia: Cómo aplicarla, plazos y ejemplos en 2026"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/componente-inflacionario-en-la-declaracion-de-renta/": {
+    "fecha_detectado": "2026-12-30T23:17:24.459825+00:00",
+    "nivel": "🟢",
+    "titulo": "Componente inflacionario en la declaración de renta: Cómo se calcula y qué porcentaje usar"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/concepto-dian-2284-de-2026-dependientes/": {
     "fecha_detectado": "2026-12-16T23:37:34.715942+00:00",
     "nivel": "🟠",
@@ -5448,6 +5478,11 @@
     "fecha_detectado": "2026-12-22T22:36:14.445046+00:00",
     "nivel": "🟢",
     "titulo": "Impuesto a los dividendos en personas naturales: Cambios 2027"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/impuesto-al-carbono/": {
+    "fecha_detectado": "2026-12-30T23:17:24.459861+00:00",
+    "nivel": "🟢",
+    "titulo": "Impuesto al carbono en Colombia 2027: Tarifas, plásticos y Ley 2646"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/impuesto-al-patrimonio-de-la-propiedad-horizontal/": {
     "fecha_detectado": "2026-10-13T18:35:50.677178+00:00",
