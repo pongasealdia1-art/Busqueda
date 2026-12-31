@@ -2499,6 +2499,11 @@
     "nivel": "🟢",
     "titulo": "¿Incentivar y gravar al mismo tiempo? El efecto económico de la nueva sobretasa en Bogotá"
   },
+  "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/infografia-calendario-tributario-bogota-2027-fechas-clave-para-pagar-sus": {
+    "fecha_detectado": "2026-12-31T19:10:48.036356+00:00",
+    "nivel": "🔴",
+    "titulo": "INFOGRAFÍA: Calendario Tributario Bogotá 2027: fechas clave para pagar sus impuestos"
+  },
   "ambitojuridico.com (tributario)::https://www.ambitojuridico.com/noticias/tributario/infografia-plazos-impuesto-de-renta-2025-y-activos-en-el-exterior-para-personas": {
     "fecha_detectado": "2026-09-19T20:25:53.114063+00:00",
     "nivel": "🟢",
@@ -5494,6 +5499,11 @@
     "nivel": "🟢",
     "titulo": "Impuesto al patrimonio 2026: ¿Cuáles son los obligados, las tarifas y plazos aplicables?"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/impuesto-nacional-al-consumo/": {
+    "fecha_detectado": "2026-12-31T19:10:45.615556+00:00",
+    "nivel": "🟢",
+    "titulo": "Impuesto nacional al consumo 2027: Tarifas, responsables y cálculo con la Ley 2646"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/impuesto-vehicular/": {
     "fecha_detectado": "2026-12-11T04:54:57.329285+00:00",
     "nivel": "🟢",
@@ -5583,6 +5593,11 @@
     "fecha_detectado": "2026-09-19T20:25:50.411415+00:00",
     "nivel": "🟡",
     "titulo": "Obras por impuestos para la reconstrucción: ¿Cómo funciona el Decreto 1389 de 2026?"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/pago-diferido-iva-microempresas/": {
+    "fecha_detectado": "2026-12-31T19:10:45.615522+00:00",
+    "nivel": "🟢",
+    "titulo": "Pago diferido del IVA para microempresas: Requisitos, plazos y ejemplos con la Ley 2646"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/patrimonio-de-una-persona-natural-en-renta/": {
     "fecha_detectado": "2026-10-22T16:11:40.737407+00:00",
