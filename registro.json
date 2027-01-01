@@ -5414,6 +5414,11 @@
     "nivel": "🟢",
     "titulo": "¿Quiénes pueden incluirse como dependientes en la declaración de renta?"
   },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/descuentos-tributarios-para-personas-juridicas/": {
+    "fecha_detectado": "2027-01-01T19:10:33.610479+00:00",
+    "nivel": "🟢",
+    "titulo": "Descuentos tributarios para personas jurídicas: Cambios 2027 por ICA y GMF"
+  },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/devolucion-del-iva-efectiva-reforma-tributaria-2026/": {
     "fecha_detectado": "2026-12-21T20:30:40.733377+00:00",
     "nivel": "🔴",
@@ -5608,6 +5613,11 @@
     "fecha_detectado": "2026-11-27T20:24:50.356225+00:00",
     "nivel": "🟢",
     "titulo": "¿Quién debe declarar renta por el año gravable 2026? Topes, casos y calendario"
+  },
+  "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/precio-de-la-gasolina/": {
+    "fecha_detectado": "2027-01-01T19:10:33.610518+00:00",
+    "nivel": "🟢",
+    "titulo": "Precio de la gasolina 2027: Aumento, impuestos y efecto en las empresas"
   },
   "siemprealdia.co::https://siemprealdia.co/colombia/impuestos/presuncion-de-ingresos-por-consignaciones/": {
     "fecha_detectado": "2026-12-11T11:49:53.931727+00:00",
