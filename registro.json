@@ -3224,6 +3224,11 @@
     "nivel": "🟢",
     "titulo": "Certificación laboral: qué debe contener, cómo pedirla y qué vale como prueba"
   },
+  "gerencie.com::https://www.gerencie.com/certificado-de-ingresos-y-retenciones-formulario-220.html": {
+    "fecha_detectado": "2027-01-02T17:37:59.171360+00:00",
+    "nivel": "🟢",
+    "titulo": "Certificado de ingresos y retenciones (formulario 220)"
+  },
   "gerencie.com::https://www.gerencie.com/cesantia-comercial.html": {
     "fecha_detectado": "2026-10-08T18:05:07.966159+00:00",
     "nivel": "🟢",
@@ -5868,6 +5873,11 @@
     "fecha_detectado": "2026-09-19T20:25:58.204126+00:00",
     "nivel": "🟡",
     "titulo": "Gobierno Petro expide decreto que moderniza la regulación de las cooperativas"
+  },
+  "valoraanalitik.com::https://www.valoraanalitik.com/nuevo-fondo-de-financiamiento-que-une-al-sector-privado-y-a-los-inversionistas-con-los-constructores-de-paz-en-colombia/": {
+    "fecha_detectado": "2027-01-02T17:38:00.806700+00:00",
+    "nivel": "🟢",
+    "titulo": "Nuevo fondo de financiamiento que une al sector privado y a los inversionistas con los constructores de paz en Colombia"
   },
   "valoraanalitik.com::https://www.valoraanalitik.com/presupuesto-de-2027-frena-la-valorizacion-de-los-tes-colombianos-y-reaviva-las-dudas-fiscales/": {
     "fecha_detectado": "2026-09-19T20:25:58.203999+00:00",
